@@ -13311,14 +13311,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.fr/jobs/companies/mistralai/product-manager-context-paris-160061",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-07",
-    "last_action_date": "2026-11-07",
+    "last_action_date": "2026-11-29",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-07",
         "action": "Lead added for Product Manager, Context at Mistral.ai (Paris). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-11-29",
+        "action": "Generated tailored application kit & cover letter (Mistral_ai_Product_Manager_Context.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -13330,14 +13334,18 @@
     "contact_name": "Hiring Team",
     "contact_email": "",
     "apply_url": "https://www.linkedin.com/jobs/view/4486990975",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-07",
-    "last_action_date": "2026-11-07",
+    "last_action_date": "2026-11-29",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-07",
         "action": "Lead added for Product Manager at Hansen Technologies (Pune Division, Maharashtra, India). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-11-29",
+        "action": "Generated tailored application kit & cover letter (Hansen_Technologies_Product_Manager.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -13437,14 +13445,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/senior-product-manager-data-lake-paris-paris-villeneuve-dascq-nord-385325",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-08",
-    "last_action_date": "2026-11-08",
+    "last_action_date": "2026-11-29",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-08",
         "action": "Lead added for Senior Product Manager - Data Lake (f/m/d) at Decathlontechnology (Paris, Paris; Villeneuve-d'Ascq, Nord). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-11-29",
+        "action": "Generated tailored application kit & cover letter (Decathlontechnology_Senior_Product_Manager_-_Data_Lake_f_m_d.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -13475,14 +13487,18 @@
     "contact_name": "Hiring Manager",
     "contact_email": "",
     "apply_url": "https://jobicy.com/jobs/154921-staff-product-manager-3",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-09",
-    "last_action_date": "2026-11-09",
+    "last_action_date": "2026-11-29",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-09",
         "action": "Lead added for Staff Product Manager at Paddle (UK (Remote)). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-11-29",
+        "action": "Generated tailored application kit & cover letter (Paddle_Staff_Product_Manager.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -13570,14 +13586,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/scaleai/product-leadership-forward-deployed-strategy-london-19628",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-09",
-    "last_action_date": "2026-11-09",
+    "last_action_date": "2026-11-29",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-09",
         "action": "Lead added for Product Leadership, Forward Deployed & Strategy at scaleai (London). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-11-29",
+        "action": "Generated tailored application kit & cover letter (scaleai_Product_Leadership_Forward_Deployed_Strategy.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -15839,6 +15859,63 @@
       {
         "date": "2026-11-28",
         "action": "Lead added for Remote Sr. Product Manager (m/f/d) at Roompricegenie (Remote Germany). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_26a09e13",
+    "company": "autoscout24",
+    "role": "Lead Product Manager, AI (m/f/d)",
+    "location": "",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/autoscout24/lead-product-manager-ai-110183",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-11-29",
+    "last_action_date": "2026-11-29",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-11-29",
+        "action": "Lead added for Lead Product Manager, AI (m/f/d) at autoscout24 (). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_dcde4ed2",
+    "company": "Keylane",
+    "role": "Product Manager AI",
+    "location": "Utrecht, Netherlands",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.nl/jobs/companies/keylane/product-manager-ai-utrecht-231554",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-11-29",
+    "last_action_date": "2026-11-29",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-11-29",
+        "action": "Lead added for Product Manager AI at Keylane (Utrecht, Netherlands). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_1a4f94e3",
+    "company": "Siemens Healthineers",
+    "role": "Sr. Product Manager, Cloud Web Application",
+    "location": "Pune District, Maharashtra, India",
+    "contact_name": "Hiring Team",
+    "contact_email": "",
+    "apply_url": "https://www.linkedin.com/jobs/view/4495097652",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-11-29",
+    "last_action_date": "2026-11-29",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-11-29",
+        "action": "Lead added for Sr. Product Manager, Cloud Web Application at Siemens Healthineers (Pune District, Maharashtra, India). Initial status: JOB_LINK_SAVED."
       }
     ]
   }

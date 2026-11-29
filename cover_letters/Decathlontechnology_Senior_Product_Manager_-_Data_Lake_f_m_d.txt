@@ -1,0 +1,32 @@
+============================================================
+COVER LETTER & APPLICATION KIT
+Target: Senior Product Manager - Data Lake (f/m/d) at Decathlontechnology
+Apply Link: https://www.arbeitnow.fr/jobs/companies/decathlontechnology/senior-product-manager-data-lake-paris-paris-villeneuve-dascq-nord-385325
+Date Generated: 2026-11-29
+============================================================
+
+[Your Name]
+[Your Phone Number] | [Your Email]
+[Your LinkedIn] | [Your Portfolio]
+
+[Date]
+
+Hiring Manager, Product Team
+Decathlontechnology
+[Paris / Villeneuve-d'Ascq, France]
+
+**RE: Senior Product Manager - Data Lake (f/m/d)**
+
+Dear Hiring Manager,
+
+As an AI Product Manager and Forward Deployed Engineer with over three years of experience building 0-to-1 AI-native products, I am thrilled to apply for the Senior Product Manager position at Decathlontechnology. My career has been defined by the intersection of complex data engineering and user-centric product strategy—from drone autonomy at FlytBase to healthcare SaaS at CrelioHealth. I am eager to leverage my expertise in architecting agentic systems and LLM-powered workflows to scale Decathlontechnology’s Data Lake capabilities, ensuring that massive datasets are transformed into actionable, high-impact product insights.
+
+I bring a proven track record of owning the full product lifecycle and driving measurable revenue growth. As a Product Manager at FlytBase, I led the 0-to-1 roadmap and launch of Prediq (AI drone SaaS), scaling it to ~$6K MRR. At CrelioHealth, I owned the roadmap for Smart Reports, increasing lab revenue by ~$2,000 MRR per facility and utilizing custom AI prompt pipelines to slash patient registration time by 58% and sample turnaround by 18%. My technical depth as an AI Engineer allows me to bridge the gap between complex data infrastructure and business value, having built internal developer CLIs and indexed 50K+ live jobs for my own AI products. I specialize in turning raw data into scalable products that optimize operational efficiency.
+
+Decathlon’s commitment to innovation in sports technology requires a Product Manager who can navigate the technical intricacies of a Data Lake while maintaining a relentless focus on the end-user experience. I am confident that my blend of technical execution and strategic product ownership will drive significant growth and data maturity for your team. I look forward to the opportunity to discuss how my background in AI and automation can accelerate Decathlontechnology
+
+============================================================
+CANDIDATE CONTACT SUMMARY:
+Name: Saurao Dalvi
+Email: sauraodalvi97@gmail.com
+Resume: /home/runner/work/AutoJobs/AutoJobs/Saurao_Dalvi_Resume.pdf
