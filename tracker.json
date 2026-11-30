@@ -13426,14 +13426,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.fr/jobs/companies/morpho/product-manager-protocol-paris-249480",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-08",
-    "last_action_date": "2026-11-08",
+    "last_action_date": "2026-11-30",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-08",
         "action": "Lead added for Product Manager (Protocol) at Morpho (Paris). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-11-30",
+        "action": "Generated tailored application kit & cover letter (Morpho_Product_Manager_Protocol.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -13468,14 +13472,18 @@
     "contact_name": "Hiring Manager",
     "contact_email": "",
     "apply_url": "https://jobicy.com/jobs/159918-product-lead-counsel",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-09",
-    "last_action_date": "2026-11-09",
+    "last_action_date": "2026-11-30",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-09",
         "action": "Lead added for Product Lead Counsel at Binance (Hong Kong,  Singapore,  UAE,  UK (Remote)). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-11-30",
+        "action": "Generated tailored application kit & cover letter (Binance_Product_Lead_Counsel.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -13510,14 +13518,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.com/jobs/companies/xalt-business-consulting-gmbh/product-manager-ai-agents-atlassian-cloud-munich-273811",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-09",
-    "last_action_date": "2026-11-09",
+    "last_action_date": "2026-11-30",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-09",
         "action": "Lead added for Product Manager - AI Agents & Atlassian Cloud at XALT Business Consulting GmbH (Munich). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-11-30",
+        "action": "Generated tailored application kit & cover letter (XALT_Business_Consulting_GmbH_Product_Manager_-_AI_Agents_Atlassian_Cloud.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -13529,14 +13541,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.com/jobs/companies/xalt-business-consulting-gmbh/product-manager-atlassian-service-management-munich-457969",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-09",
-    "last_action_date": "2026-11-09",
+    "last_action_date": "2026-11-30",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-09",
         "action": "Lead added for Product Manager - Atlassian Service Management at XALT Business Consulting GmbH (Munich). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-11-30",
+        "action": "Generated tailored application kit & cover letter (XALT_Business_Consulting_GmbH_Product_Manager_-_Atlassian_Service_Management.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -13548,14 +13564,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.com/jobs/companies/xalt-business-consulting-gmbh/product-manager-employee-communication-ai-workplace-munich-285518",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-09",
-    "last_action_date": "2026-11-09",
+    "last_action_date": "2026-11-30",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-09",
         "action": "Lead added for Product Manager - Employee Communication & AI Workplace at XALT Business Consulting GmbH (Munich). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-11-30",
+        "action": "Generated tailored application kit & cover letter (XALT_Business_Consulting_GmbH_Product_Manager_-_Employee_Communication_AI_Workplace.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
