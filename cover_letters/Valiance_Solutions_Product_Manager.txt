@@ -2,16 +2,10 @@
 COVER LETTER & APPLICATION KIT
 Target: Product Manager at Valiance Solutions
 Apply Link: https://www.linkedin.com/jobs/view/4454516367
-Date Generated: 2026-11-30
+Date Generated: 2026-12-03
 ============================================================
 
-Saurao Dalvi | Pune, India (Remote) | sauraodalvi.netlify.app | linkedin.com/in/saurao-dalvi
-
-Dear Valiance Solutions Hiring Team,
-
-I am applying for the Product Manager role at Valiance Solutions, where I would bring 3+ years of 0-to-1 AI Product Manager experience across drone autonomy, healthcare SaaS, and enterprise security SaaS. Today, as AI Product Manager and Forward Deployed Engineer at FlytBase, I own product roadmaps end to end, lead cross-functional teams across engineering, design, and go-to-market, and translate customer workflows into shipped automation and LLM-powered features. Valiance Solutions' strength in engineering delivery, automation, and scalable enterprise products is precisely where a Product Manager who codes, ships, and talks directly to customers creates the most leverage, and my portfolio of AI-native products reflects that bias toward building over speculating.
-
-The impact I deliver as a Product Manager is measurable. I owned the 0-to-1 roadmap and launch of Prediq, an AI drone SaaS product now generating roughly $6K MRR. At CrelioHealth, I owned the roadmap for Smart Reports, adding approximately $2,000 MRR per lab, and built custom AI prompt pipelines that cut patient registration time by ~58% and sample turnaround by 18%. At Sprinto, I shipped product and automation work in enterprise security SaaS, alongside internal developer CLIs and complex cross-app workflows built with Zapier, Make, and Python. Independently, I built and launched AI products including Hidden Jobs, indexing 50K+ live ATS listings, and Stare V2, and I co-founded the Elite PM platform with a Microsoft Product Manager. Discovery, prioritization, rapid prototyping with LLMs and agentic systems, and
+I am a results‑driven Product Manager
 
 ============================================================
 CANDIDATE CONTACT SUMMARY:

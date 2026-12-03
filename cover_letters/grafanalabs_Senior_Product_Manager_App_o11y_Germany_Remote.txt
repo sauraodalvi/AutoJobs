@@ -1,0 +1,21 @@
+============================================================
+COVER LETTER & APPLICATION KIT
+Target: Senior Product Manager, App o11y | Germany  | Remote at grafanalabs
+Apply Link: https://www.arbeitnow.com/jobs/companies/grafanalabs/senior-product-manager-app-o11y-germany-remote-380325
+Date Generated: 2026-12-03
+============================================================
+
+Saurao Dalvi  
+Pune, Maharashtra | +91-XXXXXXXXXX | saurao.dalvi@email.com | https://sauraodalvi.netlify.app/ | https://www.linkedin.com/in/saurao-dalvi/
+
+**Application for Senior Product Manager, App Observability (Germany | Remote)**
+
+As an AI **Product Manager** with 3+ years of 0-to-1 execution spanning drone autonomy, healthcare SaaS, and enterprise security, I am energized by Grafana Labs’ mission to democratize observability. My background building developer-first AI tooling—CLIs, agentic workflows, and LLM-powered automation—at FlytBase and Sprinto aligns directly with the need to simplify complex telemetry data for engineering teams. I thrive in high-autonomy, remote-first environments where technical depth drives product strategy, making me an immediate contributor to the App Observability roadmap.
+
+In my current role as AI **Product Manager** & Forward Deployed Engineer at FlytBase, I owned the end-to-end lifecycle of *Prediq*, an AI drone SaaS platform, scaling it to ~$6K MRR by defining the roadmap, leading cross-functional sprints, and shipping LLM-driven anomaly detection pipelines. Previously at CrelioHealth, I launched *Smart Reports*—an AI document parsing engine—that cut patient registration time by 58% and sample turnaround by 18%, generating ~$2K MRR per lab. At Sprinto, I automated cross-app compliance workflows using Python, Zapier, and Make, reducing
+
+============================================================
+CANDIDATE CONTACT SUMMARY:
+Name: Saurao Dalvi
+Email: sauraodalvi97@gmail.com
+Resume: /home/runner/work/AutoJobs/AutoJobs/Saurao_Dalvi_Resume.pdf

@@ -2,12 +2,19 @@
 COVER LETTER & APPLICATION KIT
 Target: Sr Product Manager at UKG
 Apply Link: https://www.linkedin.com/jobs/view/4452989378
-Date Generated: 2026-11-30
+Date Generated: 2026-12-03
 ============================================================
 
-I am a forward‑thinking AI Product Manager with over three years of end‑to‑end experience delivering 0‑to‑1 products that power autonomous drones, healthcare SaaS, and enterprise security platforms. My proven ability to shape visionary roadmaps, align cross‑functional teams, and translate customer pain points into scalable AI‑driven solutions directly supports UKG’s mission to innovate and grow its product portfolio. As a dedicated Product Manager, I thrive in remote, high‑velocity environments and am eager to bring that expertise to UKG’s next‑generation offerings.  
+Saurao Dalvi  
+sauraodalvi.netlify.app | LinkedIn: saurao-dalvi  
 
-In my current role at FlytBase, I owned the roadmap and launch of Prediq, an AI drone SaaS that grew to ~$6K MRR within months, and built the internal developer
+**Re: Sr Product Manager (Remote) – UKG**
+
+As an AI **Product Manager** with 3+ years of 0-to-1 execution across drone autonomy, healthcare SaaS, and enterprise security, I align directly with UKG’s mission to build human-centered technology that transforms work. At FlytBase, I function as a Forward Deployed Engineer and **Product Manager**, owning the full lifecycle of AI-native products—from technical discovery and prompt engineering to GTM strategy and revenue ownership. My background shipping LLM-powered workflows, agentic systems, and developer-facing CLIs equips me to drive immediate impact on UKG’s roadmap, bridging deep technical fluency with strategic product vision in a fully remote capacity.
+
+I have a proven track record of delivering measurable growth as a **Product Manager** leading cross-functional squads. I owned the 0-to-1 roadmap and launch of *Prediq* (AI drone SaaS), scaling it to ~$6K MRR at FlytBase. At CrelioHealth, I directed the *Smart Reports* roadmap, generating ~$2,000 MRR per lab while cutting patient registration time by 58% and sample turnaround by 18% via custom AI prompt pipelines. At Sprinto, I automated complex cross-app compliance workflows using Python, Zapier, and Make, reducing manual audit lift for enterprise customers. Beyond core roles, I independently built and launched *Hidden Jobs* (indexing 50K+ live ATS roles) and *Stare V2*, demonstrating the autonomous execution and AI-first architecture skills critical for UKG’s next phase of innovation.
+
+
 
 ============================================================
 CANDIDATE CONTACT SUMMARY:

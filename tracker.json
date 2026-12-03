@@ -13587,14 +13587,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.com/jobs/companies/conroo-gmbh/senior-product-owner-full-time-munich-134243",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-09",
-    "last_action_date": "2026-11-09",
+    "last_action_date": "2026-12-03",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-09",
         "action": "Lead added for (Senior) Product Owner | Full Time (m/w/d) at CONROO GmbH (Munich). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-03",
+        "action": "Generated tailored application kit & cover letter (CONROO_GmbH_Senior_Product_Owner_Full_Time_m_w_d.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -13648,14 +13652,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.com/jobs/companies/grafanalabs/senior-product-manager-app-o11y-germany-remote-380325",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-10",
-    "last_action_date": "2026-11-10",
+    "last_action_date": "2026-12-03",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-10",
         "action": "Lead added for Senior Product Manager, App o11y | Germany  | Remote at grafanalabs (). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-03",
+        "action": "Generated tailored application kit & cover letter (grafanalabs_Senior_Product_Manager_App_o11y_Germany_Remote.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -13724,14 +13732,18 @@
     "contact_name": "Hiring Team",
     "contact_email": "",
     "apply_url": "https://www.linkedin.com/jobs/view/4489437741",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-10",
-    "last_action_date": "2026-11-10",
+    "last_action_date": "2026-12-03",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-10",
         "action": "Lead added for Senior Product Manager at Osmos (Pune City, Maharashtra, India). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-03",
+        "action": "Generated tailored application kit & cover letter (Osmos_Senior_Product_Manager.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -13743,14 +13755,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.com/jobs/companies/klim/senior-technical-product-manager-carbon-and-environmental-models-all-genders-berlin-302944",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-11",
-    "last_action_date": "2026-11-11",
+    "last_action_date": "2026-12-03",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-11",
         "action": "Lead added for Senior Technical Product Manager - Carbon and Environmental Models (all genders) at Klim (Berlin, Germany). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-03",
+        "action": "Generated tailored application kit & cover letter (Klim_Senior_Technical_Product_Manager_-_Carbon_and_Environmental_Models_all_genders.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -13800,14 +13816,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/connectwise/remote-product-manager-469504",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-11",
-    "last_action_date": "2026-11-11",
+    "last_action_date": "2026-12-03",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-11",
         "action": "Lead added for Product Manager at Connectwise (US Remote). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-03",
+        "action": "Generated tailored application kit & cover letter (Connectwise_Product_Manager.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -15936,6 +15956,196 @@
       {
         "date": "2026-11-29",
         "action": "Lead added for Sr. Product Manager, Cloud Web Application at Siemens Healthineers (Pune District, Maharashtra, India). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_44149ff2",
+    "company": "planetlabs",
+    "role": "Senior Product Manager, Civil Government Solutions",
+    "location": "Berlin",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/planetlabs/senior-product-manager-civil-government-solutions-berlin-496972",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-03",
+    "last_action_date": "2026-12-03",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-03",
+        "action": "Lead added for Senior Product Manager, Civil Government Solutions at planetlabs (Berlin). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_529d68cf",
+    "company": "freenow",
+    "role": "Senior Product Manager - Invoicing & Partner Payouts (m/f/d) - Berlin",
+    "location": "Berlin",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/freenow/senior-product-manager-invoicing-partner-payouts-berlin-323497",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-03",
+    "last_action_date": "2026-12-03",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-03",
+        "action": "Lead added for Senior Product Manager - Invoicing & Partner Payouts (m/f/d) - Berlin at freenow (Berlin). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_d7613d51",
+    "company": "intercom",
+    "role": "Senior Product Manager (Customer Agent Team)",
+    "location": "London",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/intercom/senior-product-manager-customer-agent-team-london-81187",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-03",
+    "last_action_date": "2026-12-03",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-03",
+        "action": "Lead added for Senior Product Manager (Customer Agent Team) at intercom (London). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_4835a816",
+    "company": "intercom",
+    "role": "Senior Forward Deployed Product Manager",
+    "location": "London",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/intercom/senior-forward-deployed-product-manager-london-381926",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-03",
+    "last_action_date": "2026-12-03",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-03",
+        "action": "Lead added for Senior Forward Deployed Product Manager at intercom (London). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_e41ebc02",
+    "company": "Hive Autonomy",
+    "role": "Head of Production",
+    "location": "London",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/hive-autonomy/head-of-production-london-474387",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-03",
+    "last_action_date": "2026-12-03",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-03",
+        "action": "Lead added for Head of Production at Hive Autonomy (London). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_35a4af4e",
+    "company": "Solteo",
+    "role": "Product Manager - CDI",
+    "location": "Paris",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.fr/jobs/companies/solteo/product-manager-cdi-paris-326432",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-03",
+    "last_action_date": "2026-12-03",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-03",
+        "action": "Lead added for Product Manager - CDI at Solteo (Paris). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_f6e733ad",
+    "company": "chargepoint",
+    "role": "Lead Product Manager-Fleet Vertical (Europe)",
+    "location": "",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.fr/jobs/companies/chargepoint/lead-product-manager-fleet-vertical-europe-114212",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-03",
+    "last_action_date": "2026-12-03",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-03",
+        "action": "Lead added for Lead Product Manager-Fleet Vertical (Europe) at chargepoint (). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_00029c99",
+    "company": "Crisp",
+    "role": "Product Manager Operations",
+    "location": "Amsterdam",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.nl/jobs/companies/crisp/product-manager-operations-amsterdam-337249",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-03",
+    "last_action_date": "2026-12-03",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-03",
+        "action": "Lead added for Product Manager Operations at Crisp (Amsterdam). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_728c09d7",
+    "company": "Poki",
+    "role": "Senior Product Manager",
+    "location": "Amsterdam",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.nl/jobs/companies/poki/senior-product-manager-amsterdam-494956",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-03",
+    "last_action_date": "2026-12-03",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-03",
+        "action": "Lead added for Senior Product Manager at Poki (Amsterdam). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_b5bb07b6",
+    "company": "EIRIS",
+    "role": "Product Manager - Power Systems (SaaS)",
+    "location": "Pune Division, Maharashtra, India",
+    "contact_name": "Hiring Team",
+    "contact_email": "",
+    "apply_url": "https://www.linkedin.com/jobs/view/4495989830",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-03",
+    "last_action_date": "2026-12-03",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-03",
+        "action": "Lead added for Product Manager - Power Systems (SaaS) at EIRIS (Pune Division, Maharashtra, India). Initial status: JOB_LINK_SAVED."
       }
     ]
   }

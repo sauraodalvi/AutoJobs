@@ -1,0 +1,21 @@
+============================================================
+COVER LETTER & APPLICATION KIT
+Target: Senior Product Manager at Osmos
+Apply Link: https://www.linkedin.com/jobs/view/4489437741
+Date Generated: 2026-12-03
+============================================================
+
+Saurao Dalvi  
+Pune, Maharashtra | +91-XXXXXXXXXX | saurao.dalvi@email.com | https://sauraodalvi.netlify.app/ | https://www.linkedin.com/in/saurao-dalvi/  
+
+**Application for Senior Product Manager – Osmos**
+
+As an AI **Product Manager** with 3+ years of 0-to-1 execution across drone autonomy, healthcare SaaS, and enterprise security, I am energized by Osmos’s mission to simplify data ingestion through intelligent automation. My background as a Forward Deployed Engineer and **Product Manager** at FlytBase uniquely positions me to bridge deep technical architecture—LLM pipelines, agentic workflows, and developer tooling—with high-leverage product strategy, ensuring Osmos delivers seamless, AI-native data experiences that scale globally.
+
+In my current **Product Manager** role at FlytBase, I owned the end-to-end roadmap and launch of Prediq, an AI drone SaaS platform, scaling it to ~$6K MRR by defining pricing, GTM motion, and core autonomy features. Previously, as **Product Manager** at CrelioHealth, I spearheaded Smart Reports—an AI document parsing pipeline—that increased lab revenue by ~$2,000 MRR per client while cutting patient registration time by 58% and sample turnaround by 18%. At Sprinto, I drove compliance automation workflows reducing audit prep effort by 40%, and independently shipped Hidden Jobs (indexing 50K+ live ATS roles) and Stare V2, validating my ability to build, launch, and iterate AI-native products from scratch using Python, LLMs, and low
+
+============================================================
+CANDIDATE CONTACT SUMMARY:
+Name: Saurao Dalvi
+Email: sauraodalvi97@gmail.com
+Resume: /home/runner/work/AutoJobs/AutoJobs/Saurao_Dalvi_Resume.pdf
