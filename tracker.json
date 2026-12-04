@@ -13633,14 +13633,18 @@
     "contact_name": "Hiring Team",
     "contact_email": "",
     "apply_url": "https://www.linkedin.com/jobs/view/4480563402",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-09",
-    "last_action_date": "2026-11-09",
+    "last_action_date": "2026-12-04",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-09",
         "action": "Lead added for Senior Product Manager, Analytics and Agentic Platform at PubMatic (Pune Division, Maharashtra, India). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-04",
+        "action": "Generated tailored application kit & cover letter (PubMatic_Senior_Product_Manager_Analytics_and_Agentic_Platform.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -13675,14 +13679,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.com/jobs/companies/distribusion-technologies/remote-senior-technical-product-manager-rail-integrations-all-genders-berlin-161406",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-10",
-    "last_action_date": "2026-11-10",
+    "last_action_date": "2026-12-04",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-10",
         "action": "Lead added for Senior Technical Product Manager, Rail Integrations (all genders) at Distribusion Technologies (Remote job). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-04",
+        "action": "Generated tailored application kit & cover letter (Distribusion_Technologies_Senior_Technical_Product_Manager_Rail_Integrations_all_genders.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -13694,14 +13702,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/grafanalabs/senior-product-manager-app-o11y-uk-remote-147706",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-10",
-    "last_action_date": "2026-11-10",
+    "last_action_date": "2026-12-04",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-10",
         "action": "Lead added for Senior Product Manager, App o11y | UK | Remote at grafanalabs (). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-04",
+        "action": "Generated tailored application kit & cover letter (grafanalabs_Senior_Product_Manager_App_o11y_UK_Remote.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -13713,14 +13725,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.fr/jobs/companies/agence-du-numerique-en-sante/stagiaire-assistant-product-owner-santefr-h-f-paris-186134",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-10",
-    "last_action_date": "2026-11-10",
+    "last_action_date": "2026-12-04",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-10",
         "action": "Lead added for Stagiaire Assistant Product Owner - Santé.fr H/F at Agence du Numérique en Santé (Paris, Île-de-France, France). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-04",
+        "action": "Generated tailored application kit & cover letter (Agence_du_Numérique_en_Santé_Stagiaire_Assistant_Product_Owner_-_Santé_fr_H_F.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -13778,14 +13794,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.com/jobs/companies/lemon-markets/associate-product-manager-customer-lifecycle-berlin-75693",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-11",
-    "last_action_date": "2026-11-11",
+    "last_action_date": "2026-12-04",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-11",
         "action": "Lead added for (Associate) Product Manager - Customer Lifecycle (f/m/x) at Lemon Markets (Germany  (Hybrid)). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-04",
+        "action": "Generated tailored application kit & cover letter (Lemon_Markets_Associate_Product_Manager_-_Customer_Lifecycle_f_m_x.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -16146,6 +16166,139 @@
       {
         "date": "2026-12-03",
         "action": "Lead added for Product Manager - Power Systems (SaaS) at EIRIS (Pune Division, Maharashtra, India). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_a9c75314",
+    "company": "Taxfix",
+    "role": "AI Product Manager (d/f/m) - People Intelligence Apps",
+    "location": "Berlin",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/taxfix/ai-product-manager-people-intelligence-apps-berlin-273127",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-04",
+    "last_action_date": "2026-12-04",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-04",
+        "action": "Lead added for AI Product Manager (d/f/m) - People Intelligence Apps at Taxfix (Berlin). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_1f25b8de",
+    "company": "Affirm",
+    "role": "Senior Product Manager",
+    "location": "",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/affirm/senior-product-manager-61541",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-04",
+    "last_action_date": "2026-12-04",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-04",
+        "action": "Lead added for Senior Product Manager at Affirm (). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_5cdd7713",
+    "company": "scaleai",
+    "role": "Forward Deployed Product Manager, Enterprise",
+    "location": "London",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/scaleai/forward-deployed-product-manager-enterprise-london-183766",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-04",
+    "last_action_date": "2026-12-04",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-04",
+        "action": "Lead added for Forward Deployed Product Manager, Enterprise at scaleai (London). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_73571261",
+    "company": "Datadog",
+    "role": "Product Manager II - Real User Monitoring",
+    "location": "Paris",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.fr/jobs/companies/datadog/product-manager-ii-real-user-monitoring-paris-179494",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-04",
+    "last_action_date": "2026-12-04",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-04",
+        "action": "Lead added for Product Manager II - Real User Monitoring at Datadog (Paris). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_a89b3f31",
+    "company": "Junior Data Scientist - Downstream Demand Forecast - Value Chain ...",
+    "role": "Group Digital Product Manager - CorpOps People (f/m/d)",
+    "location": "Lille - Jardin des Plantes, Nord; Paris, Paris",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.fr/jobs/companies/junior-data-scientist-downstream-demand-forecast-value-chain/group-digital-product-manager-corpops-people-lille-jardin-des-plantes-nord-paris-paris-326831",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-04",
+    "last_action_date": "2026-12-04",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-04",
+        "action": "Lead added for Group Digital Product Manager - CorpOps People (f/m/d) at Junior Data Scientist - Downstream Demand Forecast - Value Chain ... (Lille - Jardin des Plantes, Nord; Paris, Paris). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_b3e0120b",
+    "company": "Decathlontechnology",
+    "role": "Staff Product Manager - E-Commerce Web Upper Funnel [CDI] (f/m/d)",
+    "location": "Lille, Upline, Nord; Paris, Paris",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/staff-product-manager-e-commerce-web-upper-funnel-cdi-lille-upline-nord-paris-paris-372570",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-04",
+    "last_action_date": "2026-12-04",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-04",
+        "action": "Lead added for Staff Product Manager - E-Commerce Web Upper Funnel [CDI] (f/m/d) at Decathlontechnology (Lille, Upline, Nord; Paris, Paris). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_c8f248eb",
+    "company": "Decathlontechnology",
+    "role": "Group Digital Product Manager - CorpOps People (f/m/d)",
+    "location": "Lille - Jardin des Plantes, Nord; Paris, Paris",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/group-digital-product-manager-corpops-people-lille-jardin-des-plantes-nord-paris-paris-330341",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-04",
+    "last_action_date": "2026-12-04",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-04",
+        "action": "Lead added for Group Digital Product Manager - CorpOps People (f/m/d) at Decathlontechnology (Lille - Jardin des Plantes, Nord; Paris, Paris). Initial status: JOB_LINK_SAVED."
       }
     ]
   }
