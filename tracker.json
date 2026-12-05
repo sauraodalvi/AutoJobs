@@ -13817,14 +13817,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/motorway/senior-product-manager-london-20118",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-11",
-    "last_action_date": "2026-11-11",
+    "last_action_date": "2026-12-05",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-11",
         "action": "Lead added for Senior Product Manager at Motorway (London). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-05",
+        "action": "Generated tailored application kit & cover letter (Motorway_Senior_Product_Manager.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -13859,14 +13863,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.fr/jobs/companies/horizontradingsolutions/product-owner-digital-assets-h-f-paris-paris-196045",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-11",
-    "last_action_date": "2026-11-11",
+    "last_action_date": "2026-12-05",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-11",
         "action": "Lead added for Product Owner - Digital Assets (H/F) at Horizontradingsolutions (Paris, Paris). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-05",
+        "action": "Generated tailored application kit & cover letter (Horizontradingsolutions_Product_Owner_-_Digital_Assets_H_F.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -13897,14 +13905,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.com/jobs/companies/simpson-strong-tie-gmbh/european-product-manager-frp-berlin-440552",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-12",
-    "last_action_date": "2026-11-12",
+    "last_action_date": "2026-12-05",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-12",
         "action": "Lead added for European Product Manager FRP (m/f/d) at Simpson Strong-Tie GmbH (Berlin). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-05",
+        "action": "Generated tailored application kit & cover letter (Simpson_Strong-Tie_GmbH_European_Product_Manager_FRP_m_f_d.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -13935,14 +13947,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.com/jobs/companies/clickhouse/senior-product-manager-ai-ml-berlin-430583",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-12",
-    "last_action_date": "2026-11-12",
+    "last_action_date": "2026-12-05",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-12",
         "action": "Lead added for Senior Product Manager - AI/ML at Clickhouse (Germany). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-05",
+        "action": "Generated tailored application kit & cover letter (Clickhouse_Senior_Product_Manager_-_AI_ML.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -13954,14 +13970,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/carwow/senior-product-manager-retail-media-london-352454",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-12",
-    "last_action_date": "2026-11-12",
+    "last_action_date": "2026-12-05",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-12",
         "action": "Lead added for Senior Product Manager (Retail Media) at Carwow (London). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-05",
+        "action": "Generated tailored application kit & cover letter (Carwow_Senior_Product_Manager_Retail_Media.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -16299,6 +16319,25 @@
       {
         "date": "2026-12-04",
         "action": "Lead added for Group Digital Product Manager - CorpOps People (f/m/d) at Decathlontechnology (Lille - Jardin des Plantes, Nord; Paris, Paris). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_bff16141",
+    "company": "Binance",
+    "role": "Senior Card Product Manager",
+    "location": "Hong Kong,  Singapore (Remote)",
+    "contact_name": "Hiring Manager",
+    "contact_email": "",
+    "apply_url": "https://jobicy.com/jobs/158977-senior-card-product-manager",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-05",
+    "last_action_date": "2026-12-05",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-05",
+        "action": "Lead added for Senior Card Product Manager at Binance (Hong Kong,  Singapore (Remote)). Initial status: JOB_LINK_SAVED."
       }
     ]
   }
