@@ -2,29 +2,17 @@
 COVER LETTER & APPLICATION KIT
 Target: Product Manager at Valiance Solutions
 Apply Link: https://www.linkedin.com/jobs/view/4454516367
-Date Generated: 2026-12-05
+Date Generated: 2026-12-06
 ============================================================
 
-**Saurao Dalvi**
-[Phone Number] | [Email Address] | [LinkedIn Profile] | [Portfolio Link]
+Saurao Dalvi  
+sauraodalvi.netlify.app | linkedin.com/in/saurao-dalvi | saurao.dalvi@email.com  
 
-**Hiring Manager**
-Valiance Solutions
-Remote
+**Hiring Team, Valiance Solutions**  
 
-**RE: Product Manager Application**
+As an **AI Product Manager** with 3+ years of 0-to-1 execution across drone autonomy, healthcare SaaS, and enterprise security, I am applying for the **Product Manager** role to drive Valiance Solutions’s product vision. My background as a Forward Deployed Engineer at FlytBase uniquely bridges deep technical implementation—building LLM-powered workflows, agentic systems, and developer CLIs—with strategic **Product Manager** ownership of roadmap prioritization, cross-functional leadership, and GTM execution for AI-native products in remote, global environments.  
 
-Dear Hiring Manager,
-
-I am writing to express my strong interest in the Product Manager position at Valiance Solutions. As an AI Product Manager and Forward Deployed Engineer with over three years of experience building 0-to-1 products, I specialize in bridging the gap between complex AI engineering and scalable business value. Having scaled AI-native solutions across drone autonomy, healthcare SaaS, and enterprise security, I possess the technical depth and product intuition necessary to accelerate Valiance Solutions' product vision and deliver high-impact, automated user experiences.
-
-My track record is defined by translating ambiguous requirements into revenue-generating products. At FlytBase, I owned the 0-to-1 roadmap and launch of Prediq (AI drone SaaS), successfully scaling it to ~$6K MRR. While at CrelioHealth, I served as the Product Manager for Smart Reports, increasing lab revenue by ~$2,000 MRR per facility and utilizing custom AI prompt pipelines to slash patient registration time by 58% and sample turnaround by 18%. From building developer CLIs to deploying agentic LLM workflows and indexing 50K+ jobs for AI-driven platforms, I have consistently delivered technical products that optimize operational efficiency and drive top-line growth.
-
-I am eager to bring this blend of AI expertise and product leadership to Valiance Solutions to help scale your offerings and optimize your product lifecycle. I am confident that my experience in shipping high-velocity, AI-integrated features makes me an ideal fit for your team. I look forward to the opportunity to discuss how my background as a Product Manager can contribute to your immediate growth objectives.
-
-Sincerely,
-
-**Saurao Dalvi**
+In my current **Product Manager** capacity at FlytBase, I owned the end-to-end lifecycle of *Prediq* (AI drone SaaS), scaling it to ~$6K MRR by defining pricing, positioning, and developer onboarding. Previously at CrelioHealth, I led the **Product Manager** roadmap for *Smart Reports*, driving ~$2,000 MRR per lab and cutting patient registration time by 58% and sample turnaround by 18% via custom AI prompt pipelines. At Sprinto, I automated complex compliance workflows using Python, Zapier, and Make, while independently launching *Hidden Jobs* (50K+ live ATS jobs indexed) and *Stare V2*—demonstrating consistent 0-to-1 delivery, rapid experimentation, and revenue-focused feature iteration
 
 ============================================================
 CANDIDATE CONTACT SUMMARY:

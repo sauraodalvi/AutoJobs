@@ -1,0 +1,16 @@
+============================================================
+COVER LETTER & APPLICATION KIT
+Target: Staff Product Manager at databricks
+Apply Link: https://www.arbeitnow.com/jobs/companies/databricks/staff-product-manager-berlin-180136
+Date Generated: 2026-12-06
+============================================================
+
+I am writing to express my strong interest in the Staff **Product Manager** role at Databricks in Berlin. As an AI **Product Manager** and Forward Deployed Engineer with 3+ years of 0-to-1 experience across drone autonomy, healthcare SaaS, and enterprise security, I have a proven track record of defining product vision, executing complex technical roadmaps, and shipping AI-native products that drive measurable revenue growth. My background building LLM-powered workflows, agentic systems, and developer-facing tooling aligns directly with Databricks’ mission to democratize data and AI, and I am eager to apply my expertise in unifying data, analytics, and AI on the lakehouse architecture.
+
+In my current role at FlytBase, I owned the end-to-end lifecycle of **Prediq**, a 0-to-1 AI drone SaaS platform, scaling it to ~$6K MRR by defining the GTM strategy, pricing model, and technical architecture for autonomous fleet operations. Previously at CrelioHealth, I led the **Product Manager** roadmap for Smart Reports, increasing lab revenue by ~$2,000 MRR per client and cutting patient registration time by 58% and sample turnaround by 18% through custom AI prompt pipelines and LLM-driven automation. At Sprinto, I drove compliance automation features for enterprise security, while independently building and launching AI products like Hidden Jobs (indexing 50K+ live ATS jobs) and internal developer CLIs using Python, Zapier, and Make to automate complex cross-functional workflows—demonstrating my ability to operate effectively across the full stack from strategy to
+
+============================================================
+CANDIDATE CONTACT SUMMARY:
+Name: Saurao Dalvi
+Email: sauraodalvi97@gmail.com
+Resume: /home/runner/work/AutoJobs/AutoJobs/Saurao_Dalvi_Resume.pdf

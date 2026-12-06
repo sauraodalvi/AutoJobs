@@ -2,20 +2,11 @@
 COVER LETTER & APPLICATION KIT
 Target: Sr Product Manager at UKG
 Apply Link: https://www.linkedin.com/jobs/view/4452989378
-Date Generated: 2026-12-05
+Date Generated: 2026-12-06
 ============================================================
 
-Saurao Dalvi  
-sauraodalvi.netlify.app | LinkedIn: linkedin.com/in/saurao-dalvi  
-
-Hiring Team,  
-As an AI **Product Manager** with 3+ years of 0-to-1 execution across drone autonomy, healthcare SaaS, and enterprise security, I am writing to bring my expertise in LLM-native product development and cross-functional leadership to UKG’s remote **Product Manager** role. My background aligns directly with your need for a builder who translates complex AI capabilities—agentic workflows, RAG pipelines, and developer-facing CLIs—into scalable workforce solutions that drive retention and revenue.
-
-At FlytBase, I owned the end-to-end roadmap and launch of Prediq, an AI drone SaaS product scaling to ~$6K MRR, while at CrelioHealth I drove the Smart Reports roadmap generating ~$2,000 MRR per lab and cutting patient registration time by 58% and sample turnaround by 18% via custom LLM prompt pipelines. At Sprinto, I automated enterprise compliance workflows using Python, Zapier, and Make, and independently shipped Hidden Jobs (indexing 50K+ live ATS roles) and Stare V2—demonstrating consistent delivery of high-impact AI products from ideation to monetization.
-
-I am eager to discuss how my experience shipping 0-to-1 AI products, optimizing developer experience, and scaling MRR can accelerate UKG’s product vision. Thank you for your consideration; I look forward to speaking with you.  
-
-Saurao Dalvi
+**Saurao Dalvi**
+[saurao.dalvi@email.com] | [Phone Number] | [LinkedIn URL] |
 
 ============================================================
 CANDIDATE CONTACT SUMMARY:

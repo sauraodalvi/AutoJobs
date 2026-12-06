@@ -13928,14 +13928,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.com/jobs/companies/soley-gmbh/senior-product-manager-productization-munich-55449",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-12",
-    "last_action_date": "2026-11-12",
+    "last_action_date": "2026-12-06",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-12",
         "action": "Lead added for Senior Product Manager - Productization (m/w/d) at Soley GmbH (Munich). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-06",
+        "action": "Generated tailored application kit & cover letter (Soley_GmbH_Senior_Product_Manager_-_Productization_m_w_d.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -14031,14 +14035,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.fr/jobs/companies/kaluza/product-manager-ccaas-fluent-french-english-paris-115665",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-12",
-    "last_action_date": "2026-11-12",
+    "last_action_date": "2026-12-06",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-12",
         "action": "Lead added for Product Manager (CCaaS) - (Fluent French & English) at Kaluza (Paris, France). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-06",
+        "action": "Generated tailored application kit & cover letter (Kaluza_Product_Manager_CCaaS_-_Fluent_French_English.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -14145,14 +14153,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.com/jobs/companies/techbiz-global-gmbh/remote-senior-product-manager-insurance-berlin-135350",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-13",
-    "last_action_date": "2026-11-13",
+    "last_action_date": "2026-12-06",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-13",
         "action": "Lead added for Senior Product Manager (Insurance) at TechBiz Global GmbH (Remote job). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-06",
+        "action": "Generated tailored application kit & cover letter (TechBiz_Global_GmbH_Senior_Product_Manager_Insurance.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -14164,14 +14176,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.com/jobs/companies/1global/senior-technical-product-manager-compliance-recording-berlin-150781",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-13",
-    "last_action_date": "2026-11-13",
+    "last_action_date": "2026-12-06",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-13",
         "action": "Lead added for Senior Technical Product Manager - Compliance & Recording at 1Global (Berlin, Germany). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-06",
+        "action": "Generated tailored application kit & cover letter (1Global_Senior_Technical_Product_Manager_-_Compliance_Recording.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -14240,14 +14256,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.com/jobs/companies/databricks/staff-product-manager-berlin-180136",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-14",
-    "last_action_date": "2026-11-14",
+    "last_action_date": "2026-12-06",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-14",
         "action": "Lead added for Staff Product Manager at databricks (Berlin). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-06",
+        "action": "Generated tailored application kit & cover letter (databricks_Staff_Product_Manager.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -16338,6 +16358,177 @@
       {
         "date": "2026-12-05",
         "action": "Lead added for Senior Card Product Manager at Binance (Hong Kong,  Singapore (Remote)). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_9c571120",
+    "company": "Trading 212",
+    "role": "Senior Product Manager",
+    "location": "Bulgaria,  Germany,  Ireland,  Poland,  Portugal,  Spain,  UK (Remote)",
+    "contact_name": "Hiring Manager",
+    "contact_email": "",
+    "apply_url": "https://jobicy.com/jobs/167734-senior-product-manager-22",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-06",
+    "last_action_date": "2026-12-06",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-06",
+        "action": "Lead added for Senior Product Manager at Trading 212 (Bulgaria,  Germany,  Ireland,  Poland,  Portugal,  Spain,  UK (Remote)). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_9fa9cb02",
+    "company": "Time to hire",
+    "role": "Freelance Technical Product Owner - Enterprise AI & AWS Cloud (m/w/d) | Remote",
+    "location": "Berlin",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/time-to-hire/freelance-technical-product-owner-enterprise-ai-aws-cloud-remote-berlin-302799",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-06",
+    "last_action_date": "2026-12-06",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-06",
+        "action": "Lead added for Freelance Technical Product Owner - Enterprise AI & AWS Cloud (m/w/d) | Remote at Time to hire (Berlin). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_c8e3ec54",
+    "company": "Geotab",
+    "role": "Senior Product Manager, Indoor Location (RTLS)",
+    "location": "Aachen; Berlin; Munich",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/geotab/senior-product-manager-indoor-location-rtls-aachen-berlin-munich-139916",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-06",
+    "last_action_date": "2026-12-06",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-06",
+        "action": "Lead added for Senior Product Manager, Indoor Location (RTLS) at Geotab (Aachen; Berlin; Munich). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_2cc81a56",
+    "company": "sonymusicentertainment",
+    "role": "Senior Product Manager, Data Platform - PDEGO",
+    "location": "London",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/sonymusicentertainment/senior-product-manager-data-platform-pdego-london-424649",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-06",
+    "last_action_date": "2026-12-06",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-06",
+        "action": "Lead added for Senior Product Manager, Data Platform - PDEGO at sonymusicentertainment (London). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_948b9ed7",
+    "company": "Wolt - English",
+    "role": "Product Manager, Discovery",
+    "location": "London, England, United Kingdom",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/wolt-english/product-manager-discovery-london-365877",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-06",
+    "last_action_date": "2026-12-06",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-06",
+        "action": "Lead added for Product Manager, Discovery at Wolt - English (London, England, United Kingdom). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_a5860e3b",
+    "company": "Swap",
+    "role": "Senior Product Manager",
+    "location": "London",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/swap/senior-product-manager-london-173987",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-06",
+    "last_action_date": "2026-12-06",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-06",
+        "action": "Lead added for Senior Product Manager at Swap (London). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_5ca9d6ce",
+    "company": "Perk",
+    "role": "Senior Data Product Manager - Control",
+    "location": "London",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/perk/senior-data-product-manager-control-london-435079",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-06",
+    "last_action_date": "2026-12-06",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-06",
+        "action": "Lead added for Senior Data Product Manager - Control at Perk (London). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_5f8e3b25",
+    "company": "Vibe",
+    "role": "Staff Product Manager - Measurement & Reporting",
+    "location": "Paris",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.fr/jobs/companies/vibe/staff-product-manager-measurement-reporting-paris-482872",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-06",
+    "last_action_date": "2026-12-06",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-06",
+        "action": "Lead added for Staff Product Manager - Measurement & Reporting at Vibe (Paris). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_9a8f46d5",
+    "company": "Flexport",
+    "role": "Senior Product Manager",
+    "location": "Amsterdam",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.nl/jobs/companies/flexport/senior-product-manager-amsterdam-246528",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-06",
+    "last_action_date": "2026-12-06",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-06",
+        "action": "Lead added for Senior Product Manager at Flexport (Amsterdam). Initial status: JOB_LINK_SAVED."
       }
     ]
   }
