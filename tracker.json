@@ -13997,14 +13997,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.fr/jobs/companies/kaluza/product-manager-agent-experience-francais-anglais-paris-67713",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-12",
-    "last_action_date": "2026-11-12",
+    "last_action_date": "2026-12-07",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-12",
         "action": "Lead added for Product Manager - Agent Experience ( Français/ Anglais) at Kaluza (Paris, France). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-07",
+        "action": "Generated tailored application kit & cover letter (Kaluza_Product_Manager_-_Agent_Experience_Français_Anglais.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -14016,14 +14020,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.fr/jobs/companies/kaluza/product-manager-contact-center-as-a-service-francais-anglais-paris-16290",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-12",
-    "last_action_date": "2026-11-12",
+    "last_action_date": "2026-12-07",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-12",
         "action": "Lead added for Product Manager - Contact center as a Service- ( Français/ Anglais) at Kaluza (Paris, France). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-07",
+        "action": "Generated tailored application kit & cover letter (Kaluza_Product_Manager_-_Contact_center_as_a_Service-_Français_Anglais.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -14058,14 +14066,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.nl/jobs/companies/peoplecert/remote-product-manager-prince2-netherlands-138530",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-12",
-    "last_action_date": "2026-11-12",
+    "last_action_date": "2026-12-07",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-12",
         "action": "Lead added for Product Manager PRINCE2 at Peoplecert (Netherlands). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-07",
+        "action": "Generated tailored application kit & cover letter (Peoplecert_Product_Manager_PRINCE2.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -14077,14 +14089,18 @@
     "contact_name": "Hiring Manager",
     "contact_email": "",
     "apply_url": "https://jobicy.com/jobs/161745-senior-product-manager-18",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-13",
-    "last_action_date": "2026-11-13",
+    "last_action_date": "2026-12-07",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-13",
         "action": "Lead added for Senior Product Manager at Yubico (Germany,  UK,  USA (Remote)). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-07",
+        "action": "Generated tailored application kit & cover letter (Yubico_Senior_Product_Manager.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -14096,14 +14112,18 @@
     "contact_name": "Hiring Manager",
     "contact_email": "",
     "apply_url": "https://jobicy.com/jobs/155213-principal-product-manager-personalization",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-13",
-    "last_action_date": "2026-11-13",
+    "last_action_date": "2026-12-07",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-13",
         "action": "Lead added for Principal Product Manager - Personalization at Spotify (Sweden,  UK (Remote)). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-07",
+        "action": "Generated tailored application kit & cover letter (Spotify_Principal_Product_Manager_-_Personalization.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -16529,6 +16549,196 @@
       {
         "date": "2026-12-06",
         "action": "Lead added for Senior Product Manager at Flexport (Amsterdam). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_231290d6",
+    "company": "Trading 212",
+    "role": "Lead Product Manager",
+    "location": "Bulgaria,  Germany,  Ireland,  Poland,  Spain,  UK (Remote)",
+    "contact_name": "Hiring Manager",
+    "contact_email": "",
+    "apply_url": "https://jobicy.com/jobs/167858-lead-product-manager-5",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-07",
+    "last_action_date": "2026-12-07",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-07",
+        "action": "Lead added for Lead Product Manager at Trading 212 (Bulgaria,  Germany,  Ireland,  Poland,  Spain,  UK (Remote)). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_7aaeed08",
+    "company": "Trading 212",
+    "role": "Product Manager",
+    "location": "Bulgaria,  Germany,  Ireland,  Poland,  Spain,  UK (Remote)",
+    "contact_name": "Hiring Manager",
+    "contact_email": "",
+    "apply_url": "https://jobicy.com/jobs/167852-product-manager-18",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-07",
+    "last_action_date": "2026-12-07",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-07",
+        "action": "Lead added for Product Manager at Trading 212 (Bulgaria,  Germany,  Ireland,  Poland,  Spain,  UK (Remote)). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_c48c2518",
+    "company": "Unzer",
+    "role": "Senior Product Manager - POS Payments (m/f/d)",
+    "location": "Berlin",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/unzer/senior-product-manager-pos-payments-berlin-465814",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-07",
+    "last_action_date": "2026-12-07",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-07",
+        "action": "Lead added for Senior Product Manager - POS Payments (m/f/d) at Unzer (Berlin). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_ab1f0c1f",
+    "company": "Zyngacareers",
+    "role": "Senior Product Manager - NaturalMotion",
+    "location": "London",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/zyngacareers/senior-product-manager-naturalmotion-london-284680",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-07",
+    "last_action_date": "2026-12-07",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-07",
+        "action": "Lead added for Senior Product Manager - NaturalMotion at Zyngacareers (London). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_7c0a06fd",
+    "company": "Bjak",
+    "role": "Product Lead - AI Finance",
+    "location": "United Kingdom",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/bjak/product-lead-ai-finance-london-376961",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-07",
+    "last_action_date": "2026-12-07",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-07",
+        "action": "Lead added for Product Lead - AI Finance at Bjak (United Kingdom). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_738f395a",
+    "company": "Form3",
+    "role": "Product Manager - UK Emerging Payments",
+    "location": "",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/form3/product-manager-uk-emerging-payments-234075",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-07",
+    "last_action_date": "2026-12-07",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-07",
+        "action": "Lead added for Product Manager - UK Emerging Payments at Form3 (). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_4b48a400",
+    "company": "Jobgether",
+    "role": "AI Product Manager",
+    "location": "France",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.fr/jobs/companies/jobgether/ai-product-manager-france-481907",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-07",
+    "last_action_date": "2026-12-07",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-07",
+        "action": "Lead added for AI Product Manager at Jobgether (France). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_a379bc94",
+    "company": "Insider One",
+    "role": "Senior AI Product Manager - B2B SaaS (Martech) - Europe",
+    "location": "Amsterdam, Netherlands",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.nl/jobs/companies/insider-one/senior-ai-product-manager-b2b-saas-martech-europe-amsterdam-netherlands-234067",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-07",
+    "last_action_date": "2026-12-07",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-07",
+        "action": "Lead added for Senior AI Product Manager - B2B SaaS (Martech) - Europe at Insider One (Amsterdam, Netherlands). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_980ce310",
+    "company": "EULER",
+    "role": "Product Manager",
+    "location": "Worldwide",
+    "contact_name": "Recruiting Team",
+    "contact_email": "",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-product-manager-euler-1138626",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-07",
+    "last_action_date": "2026-12-07",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-07",
+        "action": "Lead added for Product Manager at EULER (Worldwide). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_1c4f5808",
+    "company": "DICK'S Sporting Goods",
+    "role": "Group Product Manager - BI and Data Science - Merchandising & Store Operations",
+    "location": "Remote",
+    "contact_name": "Hiring Manager",
+    "contact_email": "",
+    "apply_url": "",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-07",
+    "last_action_date": "2026-12-07",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-07",
+        "action": "Lead added for Group Product Manager - BI and Data Science - Merchandising & Store Operations at DICK'S Sporting Goods (Remote). Initial status: JOB_LINK_SAVED."
       }
     ]
   }
