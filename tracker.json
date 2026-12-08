@@ -14135,14 +14135,18 @@
     "contact_name": "Hiring Manager",
     "contact_email": "",
     "apply_url": "https://jobicy.com/jobs/155210-principal-product-manager-format-foundations",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-13",
-    "last_action_date": "2026-11-13",
+    "last_action_date": "2026-12-08",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-13",
         "action": "Lead added for Principal Product Manager - Format Foundations at Spotify (Sweden,  UK (Remote)). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-08",
+        "action": "Generated tailored application kit & cover letter (Spotify_Principal_Product_Manager_-_Format_Foundations.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -14154,14 +14158,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.com/jobs/companies/tavily/senior-product-manager-agentic-search-berlin-59548",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-13",
-    "last_action_date": "2026-11-13",
+    "last_action_date": "2026-12-08",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-13",
         "action": "Lead added for Senior Product Manager, Agentic Search at Tavily (Berlin). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-08",
+        "action": "Generated tailored application kit & cover letter (Tavily_Senior_Product_Manager_Agentic_Search.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -14219,14 +14227,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.com/jobs/companies/1global/product-manager-enterprise-b2b-berlin-125576",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-13",
-    "last_action_date": "2026-11-13",
+    "last_action_date": "2026-12-08",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-13",
         "action": "Lead added for Product Manager - Enterprise (B2B) at 1Global (Berlin, Germany). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-08",
+        "action": "Generated tailored application kit & cover letter (1Global_Product_Manager_-_Enterprise_B2B.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -14238,14 +14250,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/legora/senior-product-manager-london-251232",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-13",
-    "last_action_date": "2026-11-13",
+    "last_action_date": "2026-12-08",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-13",
         "action": "Lead added for Senior Product Manager at Legora (London). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-08",
+        "action": "Generated tailored application kit & cover letter (Legora_Senior_Product_Manager.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -14257,14 +14273,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.com/jobs/companies/jimdo/senior-product-owner-support-platform-ai-germany-334823",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-14",
-    "last_action_date": "2026-11-14",
+    "last_action_date": "2026-12-08",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-14",
         "action": "Lead added for Senior Product Owner, Support Platform & AI at Jimdo (Germany). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-08",
+        "action": "Generated tailored application kit & cover letter (Jimdo_Senior_Product_Owner_Support_Platform_AI.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -16739,6 +16759,177 @@
       {
         "date": "2026-12-07",
         "action": "Lead added for Group Product Manager - BI and Data Science - Merchandising & Store Operations at DICK'S Sporting Goods (Remote). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_91fb6cd6",
+    "company": "Pliant",
+    "role": "(Senior) Product Manager - Member Management (m/f/d)",
+    "location": "Europe (Remote)",
+    "contact_name": "Hiring Manager",
+    "contact_email": "",
+    "apply_url": "https://jobicy.com/jobs/167994-senior-product-manager-member-management-m-f-d",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-08",
+    "last_action_date": "2026-12-08",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-08",
+        "action": "Lead added for (Senior) Product Manager - Member Management (m/f/d) at Pliant (Europe (Remote)). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_f8a27921",
+    "company": "Gigs",
+    "role": "Group Product Manager",
+    "location": "Berlin",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/gigs/group-product-manager-berlin-235246",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-08",
+    "last_action_date": "2026-12-08",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-08",
+        "action": "Lead added for Group Product Manager at Gigs (Berlin). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_021d4254",
+    "company": "Gigs",
+    "role": "Connectivity Product Manager, Network Integrations (Europe)",
+    "location": "Berlin",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/gigs/connectivity-product-manager-network-integrations-europe-berlin-391980",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-08",
+    "last_action_date": "2026-12-08",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-08",
+        "action": "Lead added for Connectivity Product Manager, Network Integrations (Europe) at Gigs (Berlin). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_b9c4fab3",
+    "company": "Alpas",
+    "role": "Senior Product Manager (f/m/d)",
+    "location": "Berlin",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/alpas/senior-product-manager-berlin-326086",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-08",
+    "last_action_date": "2026-12-08",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-08",
+        "action": "Lead added for Senior Product Manager (f/m/d) at Alpas (Berlin). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_0f46b75a",
+    "company": "Liqid Lig",
+    "role": "Senior Product Manager - Digital Clients: Growth & Expansion (m/w/d)",
+    "location": "Berlin",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/liqid-lig/senior-product-manager-digital-clients-growth-expansion-berlin-223147",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-08",
+    "last_action_date": "2026-12-08",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-08",
+        "action": "Lead added for Senior Product Manager - Digital Clients: Growth & Expansion (m/w/d) at Liqid Lig (Berlin). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_bf66d458",
+    "company": "Liqid Lig",
+    "role": "Senior Product Manager - Private Wealth: Growth & Expansion (m/w/d)",
+    "location": "Berlin",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/liqid-lig/senior-product-manager-private-wealth-growth-expansion-berlin-154319",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-08",
+    "last_action_date": "2026-12-08",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-08",
+        "action": "Lead added for Senior Product Manager - Private Wealth: Growth & Expansion (m/w/d) at Liqid Lig (Berlin). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_4f4e83c5",
+    "company": "Mistral.ai",
+    "role": "Product Manager, Vibe",
+    "location": "Paris",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.fr/jobs/companies/mistralai/product-manager-vibe-paris-152934",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-08",
+    "last_action_date": "2026-12-08",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-08",
+        "action": "Lead added for Product Manager, Vibe at Mistral.ai (Paris). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_932ffac9",
+    "company": "Intermedia",
+    "role": "Senior Product Manager",
+    "location": "Europe",
+    "contact_name": "Recruiting Team",
+    "contact_email": "",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-intermedia-1138704",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-08",
+    "last_action_date": "2026-12-08",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-08",
+        "action": "Lead added for Senior Product Manager at Intermedia (Europe). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_34a7af41",
+    "company": "Intermedia",
+    "role": "Sr. Product Manager - AI Builder",
+    "location": "Europe",
+    "contact_name": "Recruiting Team",
+    "contact_email": "",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-sr-product-manager-ai-builder-intermedia-1138703",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-08",
+    "last_action_date": "2026-12-08",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-08",
+        "action": "Lead added for Sr. Product Manager - AI Builder at Intermedia (Europe). Initial status: JOB_LINK_SAVED."
       }
     ]
   }
