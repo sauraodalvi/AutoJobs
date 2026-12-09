@@ -1,0 +1,36 @@
+============================================================
+COVER LETTER & APPLICATION KIT
+Target: Senior Product Manager - AI Team at Tebi
+Apply Link: https://www.arbeitnow.nl/jobs/companies/tebi/senior-product-manager-ai-team-amsterdam-124771
+Date Generated: 2026-12-09
+============================================================
+
+[Your Name]
+[Your Phone Number] | [Your Email]
+[Your LinkedIn Profile] | [Your Portfolio Link]
+
+[Date]
+
+Hiring Manager, AI Team
+Tebi
+Amsterdam, Netherlands (Remote/Hybrid)
+
+**RE: Senior Product Manager - AI Team**
+
+Dear Hiring Manager,
+
+As an AI Product Manager and Forward Deployed Engineer with over three years of experience building 0-to-1 AI-native products, I have followed Tebi’s trajectory in redefining cloud storage and data infrastructure. I specialize in bridging the gap between complex engineering and commercial viability—a skill set directly aligned with Tebi’s mission to scale intelligent, decentralized infrastructure. With a proven track record of shipping agentic systems and LLM-powered workflows, I am eager to bring my technical depth and product intuition to the AI Team in Amsterdam to drive the next generation of Tebi’s intelligent features.
+
+My career has been defined by delivering high-impact, scalable solutions across diverse SaaS environments. As a Product Manager at FlytBase, I owned the 0-to-1 roadmap and launch of Prediq (AI drone SaaS), successfully scaling it to ~$6K MRR. During my tenure at CrelioHealth, I led the roadmap for Smart Reports, increasing lab revenue by ~$2,000 MRR per facility, while leveraging custom AI prompt pipelines to slash patient registration time by 58% and sample turnaround by 18%. From building internal developer CLIs to indexing 50K+ ATS jobs for my own AI products, I possess the rare ability to function as both a strategic Product Manager and a hands-on AI Engineer, ensuring that product roadmaps are technically feasible and aggressively growth-oriented.
+
+Tebi is at a pivotal intersection of cloud scalability and AI integration, and I am confident that my experience in deploying autonomous systems and enterprise-grade AI tools will accelerate your product velocity. I am eager to discuss how my background in 0-to-1 product development can help Tebi dominate the AI-driven storage landscape. Thank you for your time and consideration.
+
+Best regards,
+
+Saurao Dalvi
+
+============================================================
+CANDIDATE CONTACT SUMMARY:
+Name: Saurao Dalvi
+Email: sauraodalvi97@gmail.com
+Resume: /home/runner/work/AutoJobs/AutoJobs/Saurao_Dalvi_Resume.pdf

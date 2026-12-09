@@ -1,0 +1,36 @@
+============================================================
+COVER LETTER & APPLICATION KIT
+Target: Lead Product Manager - H/F at Hubvisory
+Apply Link: https://www.arbeitnow.fr/jobs/companies/hubvisory/lead-product-manager-h-f-paris-474634
+Date Generated: 2026-12-09
+============================================================
+
+[Your Name]
+[Your Phone Number] | [Your Email]
+[Your LinkedIn Profile] | [Your Portfolio Link]
+
+[Date]
+
+Hiring Manager
+Hubvisory
+Paris, Île-de-France, France
+
+**RE: Lead Product Manager Application**
+
+Dear Hiring Manager,
+
+As an AI Product Manager and Engineer with over three years of experience specializing in 0-to-1 product development, I am writing to express my strong interest in the Lead Product Manager position at Hubvisory. My career has been defined by the ability to bridge the gap between complex technical engineering and scalable commercial product vision. Having built and scaled AI-native products from the ground up, I am confident that my expertise in deploying agentic systems and LLM-powered workflows aligns perfectly with Hubvisory’s commitment to driving innovation and efficiency in its product ecosystem.
+
+My track record as a Product Manager is centered on delivering measurable revenue growth and operational efficiency. At FlytBase, I owned the end-to-end roadmap and launch of Prediq (an AI drone SaaS), successfully scaling it to ~$6K MRR. During my tenure at CrelioHealth, I spearheaded the "Smart Reports" roadmap, which increased lab revenue by approximately $2,000 MRR per facility. Beyond revenue, I have a proven ability to optimize core user experiences; by designing custom AI prompt pipelines, I reduced patient registration time by 58% and sample turnaround by 18%. From building internal developer CLIs to launching high-scale products like Hidden Jobs (indexing 50K+ ATS jobs), I excel at translating ambiguous customer needs into high-impact technical requirements.
+
+I am eager to bring this blend of technical AI proficiency and strategic product leadership to Hubvisory to help scale your product offerings and drive sustainable growth. I am particularly drawn to Hubvisory's position in the market and would welcome the opportunity to discuss how my experience in building 0-to-1 AI solutions can accelerate your current roadmap. Thank you for your time and consideration.
+
+Sincerely,
+
+Saurao Dalvi
+
+============================================================
+CANDIDATE CONTACT SUMMARY:
+Name: Saurao Dalvi
+Email: sauraodalvi97@gmail.com
+Resume: /home/runner/work/AutoJobs/AutoJobs/Saurao_Dalvi_Resume.pdf

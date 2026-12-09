@@ -14395,14 +14395,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/zego/lead-ai-product-manager-telematics-london-306361",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-14",
-    "last_action_date": "2026-11-14",
+    "last_action_date": "2026-12-09",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-14",
         "action": "Lead added for Lead AI Product Manager - Telematics at Zego (London). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-09",
+        "action": "Generated tailored application kit & cover letter (Zego_Lead_AI_Product_Manager_-_Telematics.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -14471,14 +14475,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.nl/jobs/companies/tebi/senior-product-manager-ai-team-amsterdam-124771",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-14",
-    "last_action_date": "2026-11-14",
+    "last_action_date": "2026-12-09",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-14",
         "action": "Lead added for Senior Product Manager - AI Team at Tebi (Amsterdam). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-09",
+        "action": "Generated tailored application kit & cover letter (Tebi_Senior_Product_Manager_-_AI_Team.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -14509,14 +14517,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/zopa/head-of-product-security-london-403483",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-15",
-    "last_action_date": "2026-11-15",
+    "last_action_date": "2026-12-09",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-15",
         "action": "Lead added for Head of Product Security at Zopa (London). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-09",
+        "action": "Generated tailored application kit & cover letter (Zopa_Head_of_Product_Security.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -14680,14 +14692,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.fr/jobs/companies/hubvisory/lead-product-manager-h-f-paris-474634",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-18",
-    "last_action_date": "2026-11-18",
+    "last_action_date": "2026-12-09",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-18",
         "action": "Lead added for Lead Product Manager - H/F at Hubvisory (Paris, Île-de-France, France). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-09",
+        "action": "Generated tailored application kit & cover letter (Hubvisory_Lead_Product_Manager_-_H_F.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -14699,14 +14715,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.fr/jobs/companies/hubvisory/product-manager-confirme-h-f-paris-257681",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-18",
-    "last_action_date": "2026-11-18",
+    "last_action_date": "2026-12-09",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-18",
         "action": "Lead added for Product Manager Confirmé - H/F at Hubvisory (Paris, Île-de-France, France). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-09",
+        "action": "Generated tailored application kit & cover letter (Hubvisory_Product_Manager_Confirmé_-_H_F.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -16930,6 +16950,82 @@
       {
         "date": "2026-12-08",
         "action": "Lead added for Sr. Product Manager - AI Builder at Intermedia (Europe). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_67d32f0d",
+    "company": "Datadog",
+    "role": "Group Product Manager, Shared Security Platform Capabilities",
+    "location": "Paris",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.fr/jobs/companies/datadog/group-product-manager-shared-security-platform-capabilities-paris-356781",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-09",
+    "last_action_date": "2026-12-09",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-09",
+        "action": "Lead added for Group Product Manager, Shared Security Platform Capabilities at Datadog (Paris). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_8d94fb18",
+    "company": "Meteoria",
+    "role": "Product Manager SaaS IA (H/F)",
+    "location": "Paris, Île-de-France, France",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.fr/jobs/companies/meteoria/product-manager-saas-ia-h-f-paris-152460",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-09",
+    "last_action_date": "2026-12-09",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-09",
+        "action": "Lead added for Product Manager SaaS IA (H/F) at Meteoria (Paris, Île-de-France, France). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_29419723",
+    "company": "Xebiadach",
+    "role": "Product Manager M365 (Freelancer)",
+    "location": "",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.ch/jobs/companies/xebiadach/product-manager-m365-freelancer-222891",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-09",
+    "last_action_date": "2026-12-09",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-09",
+        "action": "Lead added for Product Manager M365 (Freelancer) at Xebiadach (). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_014c1617",
+    "company": "DPG Media",
+    "role": "Product Owner HR Domain & Dataplatform",
+    "location": "Amsterdam, Noord-Holland, Nederland",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.nl/jobs/companies/dpg-media/product-owner-hr-domain-dataplatform-amsterdam-5450",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-09",
+    "last_action_date": "2026-12-09",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-09",
+        "action": "Lead added for Product Owner HR Domain & Dataplatform at DPG Media (Amsterdam, Noord-Holland, Nederland). Initial status: JOB_LINK_SAVED."
       }
     ]
   }

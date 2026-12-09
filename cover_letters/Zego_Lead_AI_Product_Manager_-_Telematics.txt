@@ -1,0 +1,22 @@
+============================================================
+COVER LETTER & APPLICATION KIT
+Target: Lead AI Product Manager - Telematics at Zego
+Apply Link: https://www.arbeitnow.co.uk/jobs/companies/zego/lead-ai-product-manager-telematics-london-306361
+Date Generated: 2026-12-09
+============================================================
+
+Saurao Dalvi  
+Pune, Maharashtra | +91-XXXXXXXXXX | saurao.dalvi@email.com  
+https://sauraodalvi.netlify.app/ | https://www.linkedin.com/in/saurao-dalvi/  
+
+**Hiring Team, Zego**  
+
+As an **AI Product Manager** with 3+ years of 0-to-1 execution across drone autonomy, healthcare SaaS, and enterprise security, I am energized by Zego’s mission to power the future of commercial mobility through telematics intelligence. My background aligns directly with your need for a **Product Manager** who can translate complex sensor data and LLM-driven insights into scalable, revenue-generating insurance products; at FlytBase, I owned the full lifecycle of Prediq, an AI drone SaaS platform, defining the roadmap from concept to $6K MRR by fusing real-time telemetry with automated compliance workflows—a paradigm directly transferable to Zego’s usage-based insurance engine.  
+
+At FlytBase, I spearheaded the **AI Product Manager** mandate for developer-facing automation, shipping internal CLIs and agentic LLM pipelines (LangChain, Python, Zapier/Make) that reduced cross-app operational latency by 40%. At CrelioHealth, I drove the roadmap for Smart Reports, leveraging custom prompt engineering and RAG architectures to cut patient registration time by 58% and sample turnaround by 18%, unlocking ~$2,000
+
+============================================================
+CANDIDATE CONTACT SUMMARY:
+Name: Saurao Dalvi
+Email: sauraodalvi97@gmail.com
+Resume: /home/runner/work/AutoJobs/AutoJobs/Saurao_Dalvi_Resume.pdf
