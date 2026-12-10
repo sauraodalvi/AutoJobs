@@ -14319,14 +14319,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/xdesign/senior-product-manager-432679",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-14",
-    "last_action_date": "2026-11-14",
+    "last_action_date": "2026-12-10",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-14",
         "action": "Lead added for Senior Product Manager at Xdesign (). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-10",
+        "action": "Generated tailored application kit & cover letter (Xdesign_Senior_Product_Manager.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -14338,14 +14342,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/zego/senior-ai-product-manager-platform-london-392559",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-14",
-    "last_action_date": "2026-11-14",
+    "last_action_date": "2026-12-10",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-14",
         "action": "Lead added for Senior AI Product Manager - Platform at Zego (London). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-10",
+        "action": "Generated tailored application kit & cover letter (Zego_Senior_AI_Product_Manager_-_Platform.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -14357,14 +14365,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/zego/senior-ai-product-manager-growth-london-199324",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-14",
-    "last_action_date": "2026-11-14",
+    "last_action_date": "2026-12-10",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-14",
         "action": "Lead added for Senior AI Product Manager - Growth at Zego (London). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-10",
+        "action": "Generated tailored application kit & cover letter (Zego_Senior_AI_Product_Manager_-_Growth.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -14376,14 +14388,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/zego/senior-ai-product-manager-mobile-experience-london-478334",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-14",
-    "last_action_date": "2026-11-14",
+    "last_action_date": "2026-12-10",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-14",
         "action": "Lead added for Senior AI Product Manager - Mobile Experience at Zego (London). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-10",
+        "action": "Generated tailored application kit & cover letter (Zego_Senior_AI_Product_Manager_-_Mobile_Experience.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -14418,14 +14434,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.fr/jobs/companies/kaluza/product-manager-device-data-management-francais-anglais-paris-15594",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-14",
-    "last_action_date": "2026-11-14",
+    "last_action_date": "2026-12-10",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-14",
         "action": "Lead added for Product Manager, Device Data Management (Français/Anglais) at Kaluza (Paris, France). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-10",
+        "action": "Generated tailored application kit & cover letter (Kaluza_Product_Manager_Device_Data_Management_Français_Anglais.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -17026,6 +17046,44 @@
       {
         "date": "2026-12-09",
         "action": "Lead added for Product Owner HR Domain & Dataplatform at DPG Media (Amsterdam, Noord-Holland, Nederland). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_8a7f33bf",
+    "company": "celonis",
+    "role": "Associate Principal Product Manager, Process Management",
+    "location": "Munich",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/celonis/associate-principal-product-manager-process-management-munich-412209",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-10",
+    "last_action_date": "2026-12-10",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-10",
+        "action": "Lead added for Associate Principal Product Manager, Process Management at celonis (Munich). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_541f8648",
+    "company": "De'Longhi Group",
+    "role": "Product Manager (f/m/d)",
+    "location": "Neu-Isenburg, Hessen, Germany",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/delonghi-group/product-manager-neu-isenburg-229483",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-10",
+    "last_action_date": "2026-12-10",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-10",
+        "action": "Lead added for Product Manager (f/m/d) at De'Longhi Group (Neu-Isenburg, Hessen, Germany). Initial status: JOB_LINK_SAVED."
       }
     ]
   }
