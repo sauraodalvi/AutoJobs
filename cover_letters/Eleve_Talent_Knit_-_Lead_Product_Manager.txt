@@ -2,10 +2,14 @@
 COVER LETTER & APPLICATION KIT
 Target: Knit - Lead Product Manager at Eleve Talent
 Apply Link: https://www.arbeitnow.com/jobs/companies/eleve-talent/remote-knit-lead-product-manager-115209
-Date Generated: 2026-12-10
+Date Generated: 2026-12-11
 ============================================================
 
-**Paragraph 1:
+Saurao Dalvi is a forward‑thinking AI Product Manager with over three years of end‑to‑end ownership of 0‑to‑1 products, roadmap definition, and cross‑functional delivery—directly aligning with Eleve Talent’s mission to innovate and scale product experiences. As a Product Manager at FlytBase, I spearheaded the creation and launch of Prediq, an AI‑driven drone SaaS that grew to $6K MRR, demonstrating my ability to translate vision into revenue‑generating reality while operating in a remote, fast‑paced environment.
+
+In my roles as Product Manager at CrelioHealth and Sprinto, I delivered measurable impact: Smart Reports increased lab revenue by $2K MRR per lab, while custom AI prompt pipelines cut patient registration time by 58% and sample turnaround by 18%. I also built internal developer CLIs and automated complex workflows using Python, Zapier, and Make, reducing manual effort and accelerating time‑to‑market for new features—all while maintaining a strong focus on customer‑centric outcomes and data‑driven decision making.
+
+I am excited to bring this blend of AI expertise, product growth, and remote leadership to Eleve Talent as the Lead Product Manager for Knit. Let’s discuss how my proven track record of shipping high‑impact AI products and driving scalable MRR can accelerate Eleve Talent’s product vision and market success.
 
 ============================================================
 CANDIDATE CONTACT SUMMARY:

@@ -14457,14 +14457,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.ch/jobs/companies/blp-digital-ag/head-of-product-zurich-263883",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-14",
-    "last_action_date": "2026-11-14",
+    "last_action_date": "2026-12-11",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-14",
         "action": "Lead added for Head of Product at BLP Digital AG (Zurich). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-11",
+        "action": "Generated tailored application kit & cover letter (BLP_Digital_AG_Head_of_Product.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -14476,14 +14480,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.ch/jobs/companies/blp-digital-ag/senior-product-manager-zurich-374197",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-14",
-    "last_action_date": "2026-11-14",
+    "last_action_date": "2026-12-11",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-14",
         "action": "Lead added for Senior Product Manager at BLP Digital AG (Zurich). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-11",
+        "action": "Generated tailored application kit & cover letter (BLP_Digital_AG_Senior_Product_Manager.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -14518,14 +14526,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.com/jobs/companies/apaleo/senior-product-manager-ai-products-agentic-hospitality-germany-426998",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-15",
-    "last_action_date": "2026-11-15",
+    "last_action_date": "2026-12-11",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-15",
         "action": "Lead added for Senior Product Manager, AI Products & Agentic Hospitality (f/m/d) at Apaleo (Germany). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-11",
+        "action": "Generated tailored application kit & cover letter (Apaleo_Senior_Product_Manager_AI_Products_Agentic_Hospitality_f_m_d.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -14560,14 +14572,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.fr/jobs/companies/theodo/associate-product-manager-stage-de-fin-detudes-paris-theodo-ai-mod-324581",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-15",
-    "last_action_date": "2026-11-15",
+    "last_action_date": "2026-12-11",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-15",
         "action": "Lead added for Associate Product Manager - Stage de fin d'études Paris - Theodo AI-Mod at Theodo (Paris). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-11",
+        "action": "Generated tailored application kit & cover letter (Theodo_Associate_Product_Manager_-_Stage_de_fin_d_études_Paris_-_Theodo_AI-Mod.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -14579,14 +14595,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/wpp/product-manager-97502",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-16",
-    "last_action_date": "2026-11-16",
+    "last_action_date": "2026-12-11",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-16",
         "action": "Lead added for Product Manager at Wpp (). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-11",
+        "action": "Generated tailored application kit & cover letter (Wpp_Product_Manager.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -17084,6 +17104,82 @@
       {
         "date": "2026-12-10",
         "action": "Lead added for Product Manager (f/m/d) at De'Longhi Group (Neu-Isenburg, Hessen, Germany). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_6f855304",
+    "company": "Flix",
+    "role": "Product Manager IVU & Betriebsplanung (m/w/d)",
+    "location": "Berlin, Germany",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/flix/product-manager-ivu-betriebsplanung-berlin-209707",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-11",
+    "last_action_date": "2026-12-11",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-11",
+        "action": "Lead added for Product Manager IVU & Betriebsplanung (m/w/d) at Flix (Berlin, Germany). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_be516c5c",
+    "company": "Light Inc",
+    "role": "Product Manager, Inventory",
+    "location": "London",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/light-inc/product-manager-inventory-london-436908",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-11",
+    "last_action_date": "2026-12-11",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-11",
+        "action": "Lead added for Product Manager, Inventory at Light Inc (London). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_132d31ee",
+    "company": "Decathlontechnology",
+    "role": "Product Manager - Supply Chain Planning (Material Requirement Planning)",
+    "location": "Villeneuve-d'Ascq, Nord",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/product-manager-supply-chain-planning-material-requirement-planning-villeneuve-dascq-nord-255754",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-11",
+    "last_action_date": "2026-12-11",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-11",
+        "action": "Lead added for Product Manager - Supply Chain Planning (Material Requirement Planning) at Decathlontechnology (Villeneuve-d'Ascq, Nord). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_9d51020f",
+    "company": "Midstream Health",
+    "role": "Forward Deployed Product Manager New Verticals",
+    "location": "Remote",
+    "contact_name": "Recruiting Team",
+    "contact_email": "",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-forward-deployed-product-manager-new-verticals-midstream-health-1138826",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-11",
+    "last_action_date": "2026-12-11",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-11",
+        "action": "Lead added for Forward Deployed Product Manager New Verticals at Midstream Health (Remote). Initial status: JOB_LINK_SAVED."
       }
     ]
   }
