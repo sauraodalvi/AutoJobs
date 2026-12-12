@@ -2,17 +2,14 @@
 COVER LETTER & APPLICATION KIT
 Target: Sr Product Manager at UKG
 Apply Link: https://www.linkedin.com/jobs/view/4452989378
-Date Generated: 2026-12-11
+Date Generated: 2026-12-12
 ============================================================
 
-Saurao Dalvi  
-sauraodalvi.netlify.app | LinkedIn: saurao-dalvi  
+I am an AI Product Manager with over three years of end‑to‑end, 0‑to‑1 product experience that directly aligns with UKG’s vision of intelligent, automated workforce solutions. My background spans building AI‑native platforms—from drone autonomy at FlytBase to healthcare SaaS at CrelioHealth and enterprise security at Sprinto—where I have consistently delivered customer‑facing products that drive measurable growth while operating fully remote.
 
-**Application for Sr Product Manager (Remote) – UKG**
+As a Product Manager, I owned the roadmap and launch of Prediq, an AI drone SaaS that scaled to ~$6K MRR, and led the Smart Reports roadmap at CrelioHealth, boosting lab revenue by ~$2,000 MRR per lab. I engineered LLM‑powered prompt pipelines that cut patient registration time by 58% and sample turnaround by 18%, and I built internal developer CLIs plus automated cross‑app workflows using Python, Zapier, and Make, reducing manual effort and accelerating time‑to‑value for enterprise customers. These initiatives demonstrate my ability to ship scalable, AI‑driven products that expand market reach and increase recurring revenue.
 
-As an **AI Product Manager** with 3+ years of 0-to-1 execution across drone autonomy, healthcare SaaS, and enterprise security, I am energized by UKG’s mission to inspire every organization to become a great place to work through HCM innovation. My background as a Forward Deployed Engineer and **Product Manager** at FlytBase uniquely positions me to bridge deep technical architecture—LLM pipelines, agentic workflows, and developer CLIs—with high-stakes product strategy, delivering the AI-native workforce solutions UKG’s roadmap demands.
-
-At FlytBase, I owned the end-to-end lifecycle as **Product Manager** for Prediq, launching an AI drone SaaS platform from concept to $6K MRR in six months; at CrelioHealth, I drove the Smart Reports roadmap, generating ~$2,000 incremental MRR per lab while cutting patient registration time by 58% and sample turnaround
+I am eager to bring this proven track record of product innovation and growth to UKG as a Senior Product Manager. Let’s connect to discuss how my experience in AI product development, roadmap ownership, and cross‑functional leadership can accelerate UKG’s product portfolio and customer impact.
 
 ============================================================
 CANDIDATE CONTACT SUMMARY:
