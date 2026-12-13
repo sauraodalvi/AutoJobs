@@ -14733,14 +14733,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/dex/technical-product-manager-london-145256",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-18",
-    "last_action_date": "2026-11-18",
+    "last_action_date": "2026-12-13",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-18",
         "action": "Lead added for Technical Product Manager at Dex (London). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-13",
+        "action": "Generated tailored application kit & cover letter (Dex_Technical_Product_Manager.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -14855,14 +14859,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.fr/jobs/companies/kaluza/product-manager-customer-account-lifecycle-cal-market-interactions-paris-french-english-400700",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-18",
-    "last_action_date": "2026-11-18",
+    "last_action_date": "2026-12-13",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-18",
         "action": "Lead added for Product Manager - Customer Account Lifecycle (CAL) + Market Interactions, Paris (French & English) at Kaluza (Paris, France). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-13",
+        "action": "Generated tailored application kit & cover letter (Kaluza_Product_Manager_-_Customer_Account_Lifecycle_CAL_Market_Interactions_Paris_French_English.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -14893,14 +14901,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.ch/jobs/companies/rivia/senior-product-manager-zurich-271924",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-18",
-    "last_action_date": "2026-11-18",
+    "last_action_date": "2026-12-13",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-18",
         "action": "Lead added for Senior Product Manager at Rivia (Zurich). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-13",
+        "action": "Generated tailored application kit & cover letter (Rivia_Senior_Product_Manager.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -14988,14 +15000,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.fr/jobs/companies/hubvisory/senior-product-manager-h-f-paris-80640",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-19",
-    "last_action_date": "2026-11-19",
+    "last_action_date": "2026-12-13",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-19",
         "action": "Lead added for Senior Product Manager - H/F at Hubvisory (Paris, Île-de-France, France). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-13",
+        "action": "Generated tailored application kit & cover letter (Hubvisory_Senior_Product_Manager_-_H_F.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -15045,14 +15061,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.fr/jobs/companies/hubvisory/product-manager-f-h-lille-79200",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-19",
-    "last_action_date": "2026-11-19",
+    "last_action_date": "2026-12-13",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-19",
         "action": "Lead added for Product Manager - F/H at Hubvisory (Lille, Hauts-de-France, France). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-13",
+        "action": "Generated tailored application kit & cover letter (Hubvisory_Product_Manager_-_F_H.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -17295,6 +17315,82 @@
       {
         "date": "2026-12-12",
         "action": "Lead added for Technical Product Manager - Workflow Integration at Anybotics (Zurich). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_ebb551cf",
+    "company": "GitLab",
+    "role": "Senior Product Manager, Billing Engine & Platforms Monetization",
+    "location": "UK,  USA (Remote)",
+    "contact_name": "Hiring Manager",
+    "contact_email": "",
+    "apply_url": "https://jobicy.com/jobs/168839-senior-product-manager-billing-engine-platforms-monetization-2",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-13",
+    "last_action_date": "2026-12-13",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-13",
+        "action": "Lead added for Senior Product Manager, Billing Engine & Platforms Monetization at GitLab (UK,  USA (Remote)). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_efb70287",
+    "company": "Constellrgmbh",
+    "role": "Product Manager - Platform",
+    "location": "Berlin",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/constellrgmbh/product-manager-platform-berlin-337774",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-13",
+    "last_action_date": "2026-12-13",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-13",
+        "action": "Lead added for Product Manager - Platform at Constellrgmbh (Berlin). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_09aa07cc",
+    "company": "LemFi",
+    "role": "Staff Product Manager, Savings & Investments",
+    "location": "London",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/lemfi/staff-product-manager-savings-investments-london-58858",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-13",
+    "last_action_date": "2026-12-13",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-13",
+        "action": "Lead added for Staff Product Manager, Savings & Investments at LemFi (London). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_b59e434a",
+    "company": "Zyngacareers",
+    "role": "Lead Product Manager - NaturalMotion",
+    "location": "London",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/zyngacareers/lead-product-manager-naturalmotion-london-150498",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-13",
+    "last_action_date": "2026-12-13",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-13",
+        "action": "Lead added for Lead Product Manager - NaturalMotion at Zyngacareers (London). Initial status: JOB_LINK_SAVED."
       }
     ]
   }

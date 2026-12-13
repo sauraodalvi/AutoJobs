@@ -2,22 +2,6 @@
 COVER LETTER & APPLICATION KIT
 Target: Product Manager at Valiance Solutions
 Apply Link: https://www.linkedin.com/jobs/view/4454516367
-Date Generated: 2026-12-12
+Date Generated: 2026-12-13
 ============================================================
 
-Saurao Dalvi  
-sauraodalvi.netlify.app | LinkedIn: linkedin.com/in/saurao-dalvi  
-
-Hiring Team, Valiance Solutions  
-
-As an AI **Product Manager** with 3+ years of 0-to-1 execution across drone autonomy, healthcare SaaS, and enterprise security, I am applying for the **Product Manager** role to drive Valiance Solutions’s product vision. My background as a Forward Deployed Engineer and **Product Manager** at FlytBase uniquely positions me to bridge deep technical architecture with customer-centric roadmap strategy, delivering AI-native products that scale from concept to revenue-generating assets in complex, regulated environments.
-
-In my current **Product Manager** capacity at FlytBase, I owned the full lifecycle of Prediq, an AI drone SaaS platform, scaling it to ~$6K MRR by defining pricing, positioning, and developer-facing CLIs. Previously, as **Product Manager** at CrelioHealth, I launched Smart Reports—growing lab revenue by ~$2,000 MRR per client—and engineered custom LLM prompt pipelines that slashed patient registration time by 58% and sample turnaround by 18%. At Sprinto, I automated cross-functional security compliance workflows using Python, Zapier, and Make, while my independent builds (Hidden Jobs: 50K+ indexed ATS roles; Stare V2) demonstrate proven velocity in shipping agentic LLM systems and developer tools from scratch.
-
-I am eager to bring this blend of technical fluency and commercial instinct to Valiance Solutions as your next **Product Manager**. I welcome the opportunity to discuss how my experience scaling AI products, optimizing B2B
-
-============================================================
-CANDIDATE CONTACT SUMMARY:
-Name: Saurao Dalvi
-Email: sauraodalvi97@gmail.com
-Resume: /home/runner/work/AutoJobs/AutoJobs/Saurao_Dalvi_Resume.pdf
