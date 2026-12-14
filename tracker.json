@@ -14802,14 +14802,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.fr/jobs/companies/hubvisory/data-ia-product-manager-h-f-paris-230389",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-18",
-    "last_action_date": "2026-11-18",
+    "last_action_date": "2026-12-14",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-18",
         "action": "Lead added for Data & IA Product Manager - H/F at Hubvisory (Paris, Île-de-France, France). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-14",
+        "action": "Generated tailored application kit & cover letter (Hubvisory_Data_IA_Product_Manager_-_H_F.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -14821,14 +14825,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.fr/jobs/companies/upslide/senior-product-manager-paris-342603",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-18",
-    "last_action_date": "2026-11-18",
+    "last_action_date": "2026-12-14",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-18",
         "action": "Lead added for Senior Product Manager at UpSlide (Paris, Île-de-France, France). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-14",
+        "action": "Generated tailored application kit & cover letter (UpSlide_Senior_Product_Manager.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -14840,14 +14848,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.fr/jobs/companies/kaluza/product-manager-customer-account-lifecycle-cal-market-interactions-paris-francais-anglais-326281",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-18",
-    "last_action_date": "2026-11-18",
+    "last_action_date": "2026-12-14",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-18",
         "action": "Lead added for Product Manager - Customer Account Lifecycle (CAL) + Market Interactions, Paris (Français & Anglais) at Kaluza (Paris, France). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-14",
+        "action": "Generated tailored application kit & cover letter (Kaluza_Product_Manager_-_Customer_Account_Lifecycle_CAL_Market_Interactions_Paris_Français_Anglais.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -14882,14 +14894,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.ch/jobs/companies/blockstream/senior-product-manager-enterprise-zurich-65797",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-18",
-    "last_action_date": "2026-11-18",
+    "last_action_date": "2026-12-14",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-18",
         "action": "Lead added for Senior Product Manager, Enterprise at Blockstream (Zurich). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-14",
+        "action": "Generated tailored application kit & cover letter (Blockstream_Senior_Product_Manager_Enterprise.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -14924,14 +14940,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.com/jobs/companies/rematiq-gmbh/senior-product-manager-berlin-424805",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-19",
-    "last_action_date": "2026-11-19",
+    "last_action_date": "2026-12-14",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-19",
         "action": "Lead added for Senior Product Manager at Rematiq Gmbh (Berlin). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-14",
+        "action": "Generated tailored application kit & cover letter (Rematiq_Gmbh_Senior_Product_Manager.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -17391,6 +17411,101 @@
       {
         "date": "2026-12-13",
         "action": "Lead added for Lead Product Manager - NaturalMotion at Zyngacareers (London). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_a19d5e28",
+    "company": "Binance",
+    "role": "KYB Product Manager",
+    "location": "Hong Kong,  Singapore (Remote)",
+    "contact_name": "Hiring Manager",
+    "contact_email": "",
+    "apply_url": "https://jobicy.com/jobs/169014-kyb-product-manager",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-14",
+    "last_action_date": "2026-12-14",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-14",
+        "action": "Lead added for KYB Product Manager at Binance (Hong Kong,  Singapore (Remote)). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_7658bdb1",
+    "company": "Vinny",
+    "role": "Product Manager",
+    "location": "United Kingdom",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/vinny/product-manager-united-kingdom-177852",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-14",
+    "last_action_date": "2026-12-14",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-14",
+        "action": "Lead added for Product Manager at Vinny (United Kingdom). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_b19c8590",
+    "company": "Voodoo",
+    "role": "Senior Product Manager - Paper.io 2",
+    "location": "Paris",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.fr/jobs/companies/voodoo/senior-product-manager-paperio-2-paris-225038",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-14",
+    "last_action_date": "2026-12-14",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-14",
+        "action": "Lead added for Senior Product Manager - Paper.io 2 at Voodoo (Paris). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_deff6bb1",
+    "company": "Voodoo",
+    "role": "Product Manager - Paper.io 2",
+    "location": "Paris",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.fr/jobs/companies/voodoo/product-manager-paperio-2-paris-127219",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-14",
+    "last_action_date": "2026-12-14",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-14",
+        "action": "Lead added for Product Manager - Paper.io 2 at Voodoo (Paris). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_7545157f",
+    "company": "Hubvisory",
+    "role": "Senior/ Lead Product Manager - H/F",
+    "location": "Paris, Île-de-France, France",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.fr/jobs/companies/hubvisory/senior-lead-product-manager-h-f-paris-137514",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-14",
+    "last_action_date": "2026-12-14",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-14",
+        "action": "Lead added for Senior/ Lead Product Manager - H/F at Hubvisory (Paris, Île-de-France, France). Initial status: JOB_LINK_SAVED."
       }
     ]
   }
