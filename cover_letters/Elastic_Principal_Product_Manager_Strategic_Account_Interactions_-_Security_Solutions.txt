@@ -2,21 +2,18 @@
 COVER LETTER & APPLICATION KIT
 Target: Principal Product Manager (Strategic Account Interactions) - Security Solutions at Elastic
 Apply Link: https://www.arbeitnow.co.uk/jobs/companies/elastic/principal-product-manager-strategic-account-interactions-security-solutions-91900
-Date Generated: 2026-10-29
+Date Generated: 2026-12-16
 ============================================================
 
-**Saurao Dalvi**  
-[LinkedIn](https://www.linkedin.com/in/saurao-dalvi/) | [Portfolio](https://sauraodalvi.netlify.app/) | sauraopal@gmail.com  
+Dear Hiring Team at Elastic,
 
-Dear Hiring Manager,
+I am writing to express my strong interest in the Principal Product Manager (Strategic Account Interactions) - Security Solutions position. With over 3 years of experience as an AI Product Manager, I specialize in 0-to-1 product strategy, LLM-powered workflows, and taking SaaS platforms from concept to commercial scale.
 
-As an AI Product Manager with 3+ years of 0-to-1 experience building and scaling AI-native products in security, SaaS, and autonomy, I’ve consistently delivered customer-centric solutions that drive measurable business impact. My background aligns closely with Elastic’s vision of empowering teams with real-time data insights and intelligent automation. I’m excited to bring my expertise in strategic product thinking, cross-functional leadership, and AI-driven innovation to the role of Principal Product Manager focused on Strategic Account Interactions for Security Solutions.
+In my previous roles at FlytBase, CrelioHealth, and Sprinto, I led cross-functional teams to build AI workflows, mobile/web platforms, and enterprise solutions that accelerated MRR growth and reduced operational friction by over 50%. My background in Product Manager directly aligns with Elastic's technical and product ambitions.
 
-At FlytBase, I owned the full lifecycle of Prediq—an AI-powered drone SaaS platform—launching it from concept to $6K MRR while coordinating engineering, design, and GTM teams. At CrelioHealth, I led the roadmap of Smart Reports, boosting lab revenue by $2,000 MRR per lab and reducing patient registration time by 58% through custom LLM prompt pipelines and workflow automation. My work spans enterprise security SaaS (Sprinto), where I streamlined internal tools using Python, Zapier, and Make—cutting manual effort by over 50%. As a Product Manager across these ventures, I’ve built and launched multiple AI products including Hidden Jobs (indexing 50K+ live ATS listings) and Stare V2, demonstrating a track record of turning complexity into scalable value.
+I would welcome the opportunity to discuss how my AI product leadership can drive immediate growth for Elastic.
 
-I’m eager to discuss how my blend of AI fluency, product strategy, and hands-on execution can help Elastic continue leading in search, observability, and security. Let’s connect to explore how we can drive growth and deepen strategic account engagement together.
-
-Best regards,  
+Sincerely,
 Saurao Dalvi
 
 ============================================================

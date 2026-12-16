@@ -15162,14 +15162,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.fr/jobs/companies/hubvisory/lead-product-manager-f-h-product-operations-paris-276773",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-19",
-    "last_action_date": "2026-11-19",
+    "last_action_date": "2026-12-16",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-19",
         "action": "Lead added for Lead Product Manager F/H (Product Operations) at Hubvisory (Paris, Île-de-France, France). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-16",
+        "action": "Generated tailored application kit & cover letter (Hubvisory_Lead_Product_Manager_F_H_Product_Operations.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -15352,14 +15356,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.ch/jobs/companies/sonarsource/technical-product-manager-code-quality-geneva-417470",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-20",
-    "last_action_date": "2026-11-20",
+    "last_action_date": "2026-12-16",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-20",
         "action": "Lead added for Technical Product Manager - Code Quality at Sonarsource (Geneva). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-16",
+        "action": "Generated tailored application kit & cover letter (Sonarsource_Technical_Product_Manager_-_Code_Quality.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -15466,14 +15474,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.ch/jobs/companies/twojobs/product-manager-risk-prevention-80-100-neuhausen-am-rheinfall-378866",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-21",
-    "last_action_date": "2026-11-21",
+    "last_action_date": "2026-12-16",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-21",
         "action": "Lead added for Product Manager Risk Prevention (80-100%) at two.jobs (Neuhausen am Rheinfall). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-16",
+        "action": "Generated tailored application kit & cover letter (two_jobs_Product_Manager_Risk_Prevention_80-100.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -15485,14 +15497,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.nl/jobs/companies/doctolib/senior-product-manager-connect-amsterdam-130243",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-21",
-    "last_action_date": "2026-11-21",
+    "last_action_date": "2026-12-16",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-21",
         "action": "Lead added for Senior Product Manager - Connect (x/f/m) at Doctolib (Amsterdam). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-16",
+        "action": "Generated tailored application kit & cover letter (Doctolib_Senior_Product_Manager_-_Connect_x_f_m.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -15504,14 +15520,18 @@
     "contact_name": "Hiring Team",
     "contact_email": "",
     "apply_url": "https://www.linkedin.com/jobs/view/4492941875",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-21",
-    "last_action_date": "2026-11-21",
+    "last_action_date": "2026-12-16",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-21",
         "action": "Lead added for Senior Product Manager- Payments - Exp 4-7 years- Pune at Global Payments Inc. (Pune/Pimpri-Chinchwad Area). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-16",
+        "action": "Generated tailored application kit & cover letter (Global_Payments_Inc_Senior_Product_Manager-_Payments_-_Exp_4-7_years-_Pune.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -17640,6 +17660,158 @@
       {
         "date": "2026-12-15",
         "action": "Lead added for Senior Product Manager - Decision Product (Offer & Purchase Confidence) | Decathlon App  [Permanent - CDI] (f/m/d) at Decathlontechnology (Paris, Paris). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_c3fbe9f8",
+    "company": "Ralph",
+    "role": "Senior Product Manager (m/w/d)",
+    "location": "Berlin HQ",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/ralph/senior-product-manager-berlin-22111",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-16",
+    "last_action_date": "2026-12-16",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-16",
+        "action": "Lead added for Senior Product Manager (m/w/d) at Ralph (Berlin HQ). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_bc1474fd",
+    "company": "Ralph",
+    "role": "Product Lead (m/w/d)",
+    "location": "Berlin HQ",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/ralph/product-lead-berlin-326984",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-16",
+    "last_action_date": "2026-12-16",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-16",
+        "action": "Lead added for Product Lead (m/w/d) at Ralph (Berlin HQ). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_f3b7eb69",
+    "company": "cigus GmbH",
+    "role": "Product Owner Softwareentwicklung (m/w/d)",
+    "location": "Oberkochen, Baden-Württemberg, Deutschland",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/cigus-gmbh/product-owner-softwareentwicklung-oberkochen-101358",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-16",
+    "last_action_date": "2026-12-16",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-16",
+        "action": "Lead added for Product Owner Softwareentwicklung (m/w/d) at cigus GmbH (Oberkochen, Baden-Württemberg, Deutschland). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_983bd8be",
+    "company": "gitlab",
+    "role": "Staff Product Manager, Authentication",
+    "location": "Remote",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-staff-product-manager-authentication-442179",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-16",
+    "last_action_date": "2026-12-16",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-16",
+        "action": "Lead added for Staff Product Manager, Authentication at gitlab (Remote). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_3e3dc8f3",
+    "company": "Kaluza",
+    "role": "Product Manager Billing - (Fluent French & English)",
+    "location": "Paris, France",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.fr/jobs/companies/kaluza/product-manager-billing-fluent-french-english-paris-65316",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-16",
+    "last_action_date": "2026-12-16",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-16",
+        "action": "Lead added for Product Manager Billing - (Fluent French & English) at Kaluza (Paris, France). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_e83eef00",
+    "company": "DeepJudge",
+    "role": "In-House Product Manager",
+    "location": "Zurich HQ",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.ch/jobs/companies/deepjudge/in-house-product-manager-zurich-263421",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-16",
+    "last_action_date": "2026-12-16",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-16",
+        "action": "Lead added for In-House Product Manager at DeepJudge (Zurich HQ). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_baedde25",
+    "company": "Teampicnic",
+    "role": "Product Owner - Supply Chain",
+    "location": "Amsterdam",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.nl/jobs/companies/teampicnic/product-owner-supply-chain-amsterdam-215444",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-16",
+    "last_action_date": "2026-12-16",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-16",
+        "action": "Lead added for Product Owner - Supply Chain at Teampicnic (Amsterdam). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_dd6cd2f8",
+    "company": "Teampicnic",
+    "role": "Product Owner - Consumer App",
+    "location": "Amsterdam",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.nl/jobs/companies/teampicnic/product-owner-consumer-app-amsterdam-256590",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-16",
+    "last_action_date": "2026-12-16",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-16",
+        "action": "Lead added for Product Owner - Consumer App at Teampicnic (Amsterdam). Initial status: JOB_LINK_SAVED."
       }
     ]
   }
