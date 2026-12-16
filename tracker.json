@@ -14963,14 +14963,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.com/jobs/companies/vesoma/technical-product-manager-garching-bei-munchen-363328",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-19",
-    "last_action_date": "2026-11-19",
+    "last_action_date": "2026-12-16",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-19",
         "action": "Lead added for Technical Product Manager at Vesoma (Munich). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-16",
+        "action": "Generated tailored application kit & cover letter (Vesoma_Technical_Product_Manager.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -14982,14 +14986,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/carwow/senior-product-manager-used-cars-london-152892",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-19",
-    "last_action_date": "2026-11-19",
+    "last_action_date": "2026-12-16",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-19",
         "action": "Lead added for Senior Product Manager (Used Cars) at Carwow (London). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-16",
+        "action": "Generated tailored application kit & cover letter (Carwow_Senior_Product_Manager_Used_Cars.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -15001,14 +15009,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/carwow/senior-product-manager-dealer-experience-london-42065",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-19",
-    "last_action_date": "2026-11-19",
+    "last_action_date": "2026-12-16",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-19",
         "action": "Lead added for Senior Product Manager (Dealer Experience) at Carwow (London). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-16",
+        "action": "Generated tailored application kit & cover letter (Carwow_Senior_Product_Manager_Dealer_Experience.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -15043,14 +15055,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.fr/jobs/companies/hubvisory/senior-ai-product-manager-hf-paris-440024",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-19",
-    "last_action_date": "2026-11-19",
+    "last_action_date": "2026-12-16",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-19",
         "action": "Lead added for Senior AI Product Manager - HF at Hubvisory (Paris, Île-de-France, France). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-16",
+        "action": "Generated tailored application kit & cover letter (Hubvisory_Senior_AI_Product_Manager_-_HF.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -15062,14 +15078,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.fr/jobs/companies/hubvisory/product-leader-senior-hf-paris-443557",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-19",
-    "last_action_date": "2026-11-19",
+    "last_action_date": "2026-12-16",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-19",
         "action": "Lead added for Product Leader Senior - HF at Hubvisory (Paris, Île-de-France, France). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-16",
+        "action": "Generated tailored application kit & cover letter (Hubvisory_Product_Leader_Senior_-_HF.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -17506,6 +17526,120 @@
       {
         "date": "2026-12-14",
         "action": "Lead added for Senior/ Lead Product Manager - H/F at Hubvisory (Paris, Île-de-France, France). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_b388bd1a",
+    "company": "Alphapet Ventures GmbH",
+    "role": "Senior Product Manager (m/f/d)",
+    "location": "Munich",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/alphapet-ventures-gmbh/senior-product-manager-munich-47872",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-15",
+    "last_action_date": "2026-12-15",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-15",
+        "action": "Lead added for Senior Product Manager (m/f/d) at Alphapet Ventures GmbH (Munich). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_89f7b566",
+    "company": "Jobgether",
+    "role": "AI Research Lab Co-Founder / Head of Product",
+    "location": "Germany",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/jobgether/ai-research-lab-co-founder-head-of-product-germany-426284",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-15",
+    "last_action_date": "2026-12-15",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-15",
+        "action": "Lead added for AI Research Lab Co-Founder / Head of Product at Jobgether (Germany). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_dde7ff1d",
+    "company": "Contentstack",
+    "role": "Sr. Product Manager",
+    "location": "",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/contentstack/sr-product-manager-203392",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-15",
+    "last_action_date": "2026-12-15",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-15",
+        "action": "Lead added for Sr. Product Manager at Contentstack (). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_97e7166a",
+    "company": "Octopus Energy Group",
+    "role": "Product Manager (Uplight)",
+    "location": "London (GB)",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/octopus-energy-group/product-manager-uplight-london-gb-33344",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-15",
+    "last_action_date": "2026-12-15",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-15",
+        "action": "Lead added for Product Manager (Uplight) at Octopus Energy Group (London (GB)). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_f993879d",
+    "company": "Octopus Energy Group",
+    "role": "Product Manager",
+    "location": "London (GB)",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/octopus-energy-group/product-manager-london-gb-479272",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-15",
+    "last_action_date": "2026-12-15",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-15",
+        "action": "Lead added for Product Manager at Octopus Energy Group (London (GB)). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_01d0febb",
+    "company": "Decathlontechnology",
+    "role": "Senior Product Manager - Decision Product (Offer & Purchase Confidence) | Decathlon App  [Permanent - CDI] (f/m/d)",
+    "location": "Paris, Paris",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/senior-product-manager-decision-product-offer-purchase-confidence-decathlon-app-permanent-cdi-paris-paris-141552",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-15",
+    "last_action_date": "2026-12-15",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-15",
+        "action": "Lead added for Senior Product Manager - Decision Product (Offer & Purchase Confidence) | Decathlon App  [Permanent - CDI] (f/m/d) at Decathlontechnology (Paris, Paris). Initial status: JOB_LINK_SAVED."
       }
     ]
   }
