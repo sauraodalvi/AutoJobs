@@ -15124,14 +15124,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.fr/jobs/companies/hubvisory/senior-data-product-manager-hf-paris-263346",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-19",
-    "last_action_date": "2026-11-19",
+    "last_action_date": "2026-12-17",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-19",
         "action": "Lead added for Senior Data Product Manager - HF at Hubvisory (Paris, Île-de-France, France). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-17",
+        "action": "Generated tailored application kit & cover letter (Hubvisory_Senior_Data_Product_Manager_-_HF.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -15143,14 +15147,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.fr/jobs/companies/hubvisory/ai-product-manager-lille-30774",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-19",
-    "last_action_date": "2026-11-19",
+    "last_action_date": "2026-12-17",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-19",
         "action": "Lead added for AI Product Manager at Hubvisory (Lille, Hauts-de-France, France). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-17",
+        "action": "Generated tailored application kit & cover letter (Hubvisory_AI_Product_Manager.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -15185,14 +15193,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.nl/jobs/companies/talk360/senior-product-manager-amsterdam-125135",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-19",
-    "last_action_date": "2026-11-19",
+    "last_action_date": "2026-12-17",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-19",
         "action": "Lead added for Senior Product Manager at Talk360 (Amsterdam, Noord-Holland, Netherlands). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-17",
+        "action": "Generated tailored application kit & cover letter (Talk360_Senior_Product_Manager.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -15204,14 +15216,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.nl/jobs/companies/dpg-media/product-owner-amsterdam-445460",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-19",
-    "last_action_date": "2026-11-19",
+    "last_action_date": "2026-12-17",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-19",
         "action": "Lead added for Product Owner at DPG Media (Amsterdam, Noord-Holland, Nederland). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-17",
+        "action": "Generated tailored application kit & cover letter (DPG_Media_Product_Owner.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -15223,14 +15239,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.com/jobs/companies/verve/senior-product-manager-2566",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-20",
-    "last_action_date": "2026-11-20",
+    "last_action_date": "2026-12-17",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-20",
         "action": "Lead added for Senior Product Manager (w/m/d) at Verve (). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-17",
+        "action": "Generated tailored application kit & cover letter (Verve_Senior_Product_Manager_w_m_d.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -17812,6 +17832,139 @@
       {
         "date": "2026-12-16",
         "action": "Lead added for Product Owner - Consumer App at Teampicnic (Amsterdam). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_3ae7c78b",
+    "company": "Arsipa GmbH",
+    "role": "Data Product Owner (w/m/d) - hybrid in Berlin",
+    "location": "Berlin, Berlin, Deutschland",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/arsipa-gmbh/data-product-owner-hybrid-in-berlin-460632",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-17",
+    "last_action_date": "2026-12-17",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-17",
+        "action": "Lead added for Data Product Owner (w/m/d) - hybrid in Berlin at Arsipa GmbH (Berlin, Berlin, Deutschland). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_e284e705",
+    "company": "Arsipa GmbH",
+    "role": "Product Manager (w/m/d) - Fachmodule Arbeitsmedizin & Arbeitssicherheit",
+    "location": "Berlin, Berlin, Deutschland",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/arsipa-gmbh/product-manager-fachmodule-arbeitsmedizin-arbeitssicherheit-berlin-317818",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-17",
+    "last_action_date": "2026-12-17",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-17",
+        "action": "Lead added for Product Manager (w/m/d) - Fachmodule Arbeitsmedizin & Arbeitssicherheit at Arsipa GmbH (Berlin, Berlin, Deutschland). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_b6a7fcca",
+    "company": "Artefactlinkedin",
+    "role": "(Junior) AI Product Manager (m/w/d)",
+    "location": "Berlin, Berlin; Hamburg, Hamburg; München, Bavaria",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/artefactlinkedin/junior-ai-product-manager-berlin-berlin-hamburg-hamburg-munchen-bavaria-119804",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-17",
+    "last_action_date": "2026-12-17",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-17",
+        "action": "Lead added for (Junior) AI Product Manager (m/w/d) at Artefactlinkedin (Berlin, Berlin; Hamburg, Hamburg; München, Bavaria). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_2c12f09a",
+    "company": "Deliveroo",
+    "role": "Product Manager, Pricing",
+    "location": "London, England, United Kingdom",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/product-manager-pricing-london-112888",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-17",
+    "last_action_date": "2026-12-17",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-17",
+        "action": "Lead added for Product Manager, Pricing at Deliveroo (London, England, United Kingdom). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_d73bc8bb",
+    "company": "Doctrine",
+    "role": "Senior Growth Product Manager",
+    "location": "Paris",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.fr/jobs/companies/doctrine/senior-growth-product-manager-paris-338505",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-17",
+    "last_action_date": "2026-12-17",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-17",
+        "action": "Lead added for Senior Growth Product Manager at Doctrine (Paris). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_6bce9865",
+    "company": "Sonarsource",
+    "role": "Senior Staff Product Manager - AI Agents",
+    "location": "Geneva",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.ch/jobs/companies/sonarsource/senior-staff-product-manager-ai-agents-geneva-23004",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-17",
+    "last_action_date": "2026-12-17",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-17",
+        "action": "Lead added for Senior Staff Product Manager - AI Agents at Sonarsource (Geneva). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_f92b0b6f",
+    "company": "Vitestro",
+    "role": "Product Manager",
+    "location": "Utrecht, Utrecht, Netherlands",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.nl/jobs/companies/vitestro/product-manager-utrecht-364448",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-17",
+    "last_action_date": "2026-12-17",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-17",
+        "action": "Lead added for Product Manager at Vitestro (Utrecht, Utrecht, Netherlands). Initial status: JOB_LINK_SAVED."
       }
     ]
   }
