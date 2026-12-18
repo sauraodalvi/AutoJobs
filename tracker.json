@@ -15262,14 +15262,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/wheely/product-manager-ux-london-237417",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-20",
-    "last_action_date": "2026-11-20",
+    "last_action_date": "2026-12-18",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-20",
         "action": "Lead added for Product Manager, UX at Wheely (London). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-18",
+        "action": "Generated tailored application kit & cover letter (Wheely_Product_Manager_UX.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -15281,14 +15285,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/beamery/senior-product-manager-data-foundry-london-384299",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-20",
-    "last_action_date": "2026-11-20",
+    "last_action_date": "2026-12-18",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-20",
         "action": "Lead added for Senior Product Manager, Data Foundry at Beamery (London, UK). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-18",
+        "action": "Generated tailored application kit & cover letter (Beamery_Senior_Product_Manager_Data_Foundry.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -15300,14 +15308,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/trading212/lead-product-manager-london-474316",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-20",
-    "last_action_date": "2026-11-20",
+    "last_action_date": "2026-12-18",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-20",
         "action": "Lead added for Lead Product Manager at Trading212 (London). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-18",
+        "action": "Generated tailored application kit & cover letter (Trading212_Lead_Product_Manager.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -15319,14 +15331,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/trading212/product-manager-london-170116",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-20",
-    "last_action_date": "2026-11-20",
+    "last_action_date": "2026-12-18",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-20",
         "action": "Lead added for Product Manager at Trading212 (London). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-18",
+        "action": "Generated tailored application kit & cover letter (Trading212_Product_Manager.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -15338,14 +15354,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/trading212/senior-product-manager-london-54062",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-20",
-    "last_action_date": "2026-11-20",
+    "last_action_date": "2026-12-18",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-20",
         "action": "Lead added for Senior Product Manager at Trading212 (London). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-18",
+        "action": "Generated tailored application kit & cover letter (Trading212_Senior_Product_Manager.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -17965,6 +17985,63 @@
       {
         "date": "2026-12-17",
         "action": "Lead added for Product Manager at Vitestro (Utrecht, Utrecht, Netherlands). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_884c1381",
+    "company": "Alohi",
+    "role": "Senior Product Manager",
+    "location": "Geneva",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.ch/jobs/companies/alohi/senior-product-manager-geneva-437790",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-18",
+    "last_action_date": "2026-12-18",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-18",
+        "action": "Lead added for Senior Product Manager at Alohi (Geneva). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_ae68621e",
+    "company": "Fastned",
+    "role": "Product Manager - Payments",
+    "location": "Amsterdam, Noord-Holland, Netherlands",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.nl/jobs/companies/fastned/product-manager-payments-amsterdam-364923",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-18",
+    "last_action_date": "2026-12-18",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-18",
+        "action": "Lead added for Product Manager - Payments at Fastned (Amsterdam, Noord-Holland, Netherlands). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_78028b88",
+    "company": "Fastned",
+    "role": "Product Manager - Charging",
+    "location": "Amsterdam, Noord-Holland, Netherlands",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.nl/jobs/companies/fastned/product-manager-charging-amsterdam-76011",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-18",
+    "last_action_date": "2026-12-18",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-18",
+        "action": "Lead added for Product Manager - Charging at Fastned (Amsterdam, Noord-Holland, Netherlands). Initial status: JOB_LINK_SAVED."
       }
     ]
   }
