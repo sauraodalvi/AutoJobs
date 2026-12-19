@@ -15377,14 +15377,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/suvoda/senior-product-manager-146874",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-20",
-    "last_action_date": "2026-11-20",
+    "last_action_date": "2026-12-19",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-20",
         "action": "Lead added for Senior Product Manager at Suvoda (). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-19",
+        "action": "Generated tailored application kit & cover letter (Suvoda_Senior_Product_Manager.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -15419,14 +15423,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.nl/jobs/companies/insify/product-manager-insurance-pc-amsterdam-124103",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-20",
-    "last_action_date": "2026-11-20",
+    "last_action_date": "2026-12-19",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-20",
         "action": "Lead added for Product Manager Insurance P&C at Insify (Amsterdam). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-19",
+        "action": "Generated tailored application kit & cover letter (Insify_Product_Manager_Insurance_P_C.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -15438,14 +15446,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.nl/jobs/companies/optics11/senior-product-manager-towed-array-solutions-amsterdam-381643",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-20",
-    "last_action_date": "2026-11-20",
+    "last_action_date": "2026-12-19",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-20",
         "action": "Lead added for Senior Product Manager (Towed Array Solutions) at Optics11 (Amsterdam, Noord-Holland, Netherlands). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-19",
+        "action": "Generated tailored application kit & cover letter (Optics11_Senior_Product_Manager_Towed_Array_Solutions.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -15476,14 +15488,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.com/jobs/companies/n8n/head-of-product-design-berlin-398688",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-21",
-    "last_action_date": "2026-11-21",
+    "last_action_date": "2026-12-19",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-21",
         "action": "Lead added for Head of Product Design at N8N (Berlin, Germany). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-19",
+        "action": "Generated tailored application kit & cover letter (N8N_Head_of_Product_Design.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -15495,14 +15511,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.fr/jobs/companies/mirakllabs/tech-product-manager-agentic-platform-paris-495924",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-21",
-    "last_action_date": "2026-11-21",
+    "last_action_date": "2026-12-19",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-21",
         "action": "Lead added for Tech Product Manager - Agentic Platform at mirakllabs (Paris). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-19",
+        "action": "Generated tailored application kit & cover letter (mirakllabs_Tech_Product_Manager_-_Agentic_Platform.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -18042,6 +18062,82 @@
       {
         "date": "2026-12-18",
         "action": "Lead added for Product Manager - Charging at Fastned (Amsterdam, Noord-Holland, Netherlands). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_b0c54af6",
+    "company": "Mistral.ai",
+    "role": "Product Manager, Fraud & Trust",
+    "location": "Paris",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.fr/jobs/companies/mistralai/product-manager-fraud-trust-paris-301726",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-19",
+    "last_action_date": "2026-12-19",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-19",
+        "action": "Lead added for Product Manager, Fraud & Trust at Mistral.ai (Paris). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_1366a5cc",
+    "company": "Didomi",
+    "role": "Staff Product Manager",
+    "location": "Paris,France",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.fr/jobs/companies/didomi/staff-product-manager-parisfrance-346829",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-19",
+    "last_action_date": "2026-12-19",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-19",
+        "action": "Lead added for Staff Product Manager at Didomi (Paris,France). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_b64ffba4",
+    "company": "SkyCell AG",
+    "role": "Product Manager",
+    "location": "Remote job",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.ch/jobs/companies/skycell-ag/remote-product-manager-zurich-152623",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-19",
+    "last_action_date": "2026-12-19",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-19",
+        "action": "Lead added for Product Manager at SkyCell AG (Remote job). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_496b8e60",
+    "company": "Finom",
+    "role": "Senior Product Manager",
+    "location": "",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.nl/jobs/companies/finom/senior-product-manager-107674",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-19",
+    "last_action_date": "2026-12-19",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-19",
+        "action": "Lead added for Senior Product Manager at Finom (). Initial status: JOB_LINK_SAVED."
       }
     ]
   }
