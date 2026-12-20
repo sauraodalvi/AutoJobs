@@ -1,0 +1,20 @@
+============================================================
+COVER LETTER & APPLICATION KIT
+Target: Product Manager - Realtime at Supabase
+Apply Link: https://jobicy.com/jobs/156943-product-manager-realtime
+Date Generated: 2026-12-20
+============================================================
+
+Dear Hiring Team,  
+
+I am an AI Product Manager with over three years of end‑to‑end experience delivering 0‑to‑1 products that power real‑time, AI‑driven experiences. At FlytBase, I defined and shipped the Prediq roadmap—a drone autonomy SaaS that grew to $6K MRR—while simultaneously architecting LLM‑powered workflows and agentic systems that reduced manual effort by more than half. My blend of deep technical insight and market‑focused product strategy aligns directly with Supabase’s vision of enabling developers to build real‑time, collaborative applications at scale.  
+
+In my recent roles, I have consistently driven measurable growth as a Product Manager: I owned the Smart Reports roadmap at CrelioHealth, boosting lab revenue by $2,000 MRR per lab, and engineered AI prompt pipelines that cut patient registration time by 58% and sample turnaround by 18%. At Sprinto, I built internal developer CLIs and automated cross‑app processes using Python, Zapier, and Make, accelerating delivery cycles and improving operational efficiency. These experiences have honed my ability to translate customer pain points into scalable product features, increase MRR, and launch high‑impact AI‑native solutions—exactly the expertise Supabase seeks to expand its realtime ecosystem.  
+
+I am eager to discuss how my proven track record of shipping innovative, AI‑enhanced products and driving revenue growth can contribute to Supabase’s next wave of realtime innovations. Thank you for considering my application; I look forward to the opportunity to speak with you soon.
+
+============================================================
+CANDIDATE CONTACT SUMMARY:
+Name: Saurao Dalvi
+Email: sauraodalvi97@gmail.com
+Resume: /home/runner/work/AutoJobs/AutoJobs/Saurao_Dalvi_Resume.pdf

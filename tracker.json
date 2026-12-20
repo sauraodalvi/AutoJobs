@@ -15603,14 +15603,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.com/jobs/companies/distribusion-technologies/remote-lead-technical-product-manager-rail-integrations-all-genders-berlin-334186",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-22",
-    "last_action_date": "2026-11-22",
+    "last_action_date": "2026-12-20",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-22",
         "action": "Lead added for Lead Technical Product Manager, Rail Integrations (all genders) at Distribusion Technologies (Remote job). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-20",
+        "action": "Generated tailored application kit & cover letter (Distribusion_Technologies_Lead_Technical_Product_Manager_Rail_Integrations_all_genders.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -15660,14 +15664,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.com/jobs/companies/conroo-gmbh/senior-product-manager-full-time-munich-43462",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-23",
-    "last_action_date": "2026-11-23",
+    "last_action_date": "2026-12-20",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-23",
         "action": "Lead added for (Senior) Product Manager | Full Time (m/w/d) at CONROO GmbH (Munich). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-20",
+        "action": "Generated tailored application kit & cover letter (CONROO_GmbH_Senior_Product_Manager_Full_Time_m_w_d.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -15717,14 +15725,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/axon/sr-product-manager-ii-london-490999",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-24",
-    "last_action_date": "2026-11-24",
+    "last_action_date": "2026-12-20",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-24",
         "action": "Lead added for Sr Product Manager II at Axon (London). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-20",
+        "action": "Generated tailored application kit & cover letter (Axon_Sr_Product_Manager_II.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -15831,14 +15843,18 @@
     "contact_name": "Hiring Manager",
     "contact_email": "",
     "apply_url": "https://jobicy.com/jobs/156943-product-manager-realtime",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-25",
-    "last_action_date": "2026-11-25",
+    "last_action_date": "2026-12-20",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-25",
         "action": "Lead added for Product Manager - Realtime at Supabase (Anywhere (Remote)). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-20",
+        "action": "Generated tailored application kit & cover letter (Supabase_Product_Manager_-_Realtime.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -15850,14 +15866,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.fr/jobs/companies/hubvisory/product-manager-ia-data-hf-paris-336163",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-25",
-    "last_action_date": "2026-11-25",
+    "last_action_date": "2026-12-20",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-25",
         "action": "Lead added for Product Manager IA & Data - HF at Hubvisory (Paris, Île-de-France, France). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-20",
+        "action": "Generated tailored application kit & cover letter (Hubvisory_Product_Manager_IA_Data_-_HF.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -18138,6 +18158,196 @@
       {
         "date": "2026-12-19",
         "action": "Lead added for Senior Product Manager at Finom (). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_5a76604d",
+    "company": "planetlabs",
+    "role": "Senior Product Manager, Sovereign & Hybrid Deployments",
+    "location": "Berlin",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/planetlabs/senior-product-manager-sovereign-hybrid-deployments-berlin-8379",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-20",
+    "last_action_date": "2026-12-20",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-20",
+        "action": "Lead added for Senior Product Manager, Sovereign & Hybrid Deployments at planetlabs (Berlin). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_8a7a4977",
+    "company": "idnow",
+    "role": "Product Owner - Trust Services (eIDAS2, EUDI Wallet & Trust Platform) (f/m/d)",
+    "location": "Berlin, Berlin; München, Bavaria",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/idnow/product-owner-trust-services-eidas2-eudi-wallet-trust-platform-berlin-berlin-munchen-bavaria-175003",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-20",
+    "last_action_date": "2026-12-20",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-20",
+        "action": "Lead added for Product Owner - Trust Services (eIDAS2, EUDI Wallet & Trust Platform) (f/m/d) at idnow (Berlin, Berlin; München, Bavaria). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_c6c4d5a9",
+    "company": "Provectus",
+    "role": "Senior Product Owner/ Forward Deployed Executive - AI Delivery",
+    "location": "Germany",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/provectus/senior-product-owner-forward-deployed-executive-ai-delivery-germany-81720",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-20",
+    "last_action_date": "2026-12-20",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-20",
+        "action": "Lead added for Senior Product Owner/ Forward Deployed Executive - AI Delivery at Provectus (Germany). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_14cda6c0",
+    "company": "capco",
+    "role": "Product Manager* - Artificial Intelligence",
+    "location": "",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/capco/product-manager-artificial-intelligence-329758",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-20",
+    "last_action_date": "2026-12-20",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-20",
+        "action": "Lead added for Product Manager* - Artificial Intelligence at capco (). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_3cc30d65",
+    "company": "RobCo",
+    "role": "Product Manager - Autonomous Robots (m/f/d)",
+    "location": "Munich",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/robco/product-manager-autonomous-robots-munich-244062",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-20",
+    "last_action_date": "2026-12-20",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-20",
+        "action": "Lead added for Product Manager - Autonomous Robots (m/f/d) at RobCo (Munich). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_400d7a3d",
+    "company": "Doctolib",
+    "role": "Product Manager Identity and Access Management (x/f/m)",
+    "location": "Berlin",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/doctolib/product-manager-identity-and-access-management-berlin-437956",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-20",
+    "last_action_date": "2026-12-20",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-20",
+        "action": "Lead added for Product Manager Identity and Access Management (x/f/m) at Doctolib (Berlin). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_6a37181d",
+    "company": "Watershed",
+    "role": "Product manager, energy management",
+    "location": "London",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/watershed/product-manager-energy-management-london-197272",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-20",
+    "last_action_date": "2026-12-20",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-20",
+        "action": "Lead added for Product manager, energy management at Watershed (London). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_9e76882f",
+    "company": "Comind",
+    "role": "Senior Product Manager, Software Delivery",
+    "location": "London, UK",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/comind/senior-product-manager-software-delivery-london-47119",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-20",
+    "last_action_date": "2026-12-20",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-20",
+        "action": "Lead added for Senior Product Manager, Software Delivery at Comind (London, UK). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_2b3e52d3",
+    "company": "Voodoo",
+    "role": "Product Manager - Loop Sort",
+    "location": "Paris",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.fr/jobs/companies/voodoo/product-manager-loop-sort-paris-471089",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-20",
+    "last_action_date": "2026-12-20",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-20",
+        "action": "Lead added for Product Manager - Loop Sort at Voodoo (Paris). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_8b158c2b",
+    "company": "Super Dispatch",
+    "role": "Product Manager",
+    "location": "Europe",
+    "contact_name": "Recruiting Team",
+    "contact_email": "",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-product-manager-super-dispatch-1139266",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-20",
+    "last_action_date": "2026-12-20",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-20",
+        "action": "Lead added for Product Manager at Super Dispatch (Europe). Initial status: JOB_LINK_SAVED."
       }
     ]
   }
