@@ -15626,14 +15626,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.com/jobs/companies/databricks/product-manager-new-grad-2027-berlin-430740",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-22",
-    "last_action_date": "2026-11-22",
+    "last_action_date": "2026-12-21",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-22",
         "action": "Lead added for Product Manager, New Grad (2027) - Berlin at databricks (Berlin). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-21",
+        "action": "Generated tailored application kit & cover letter (databricks_Product_Manager_New_Grad_2027_-_Berlin.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -15645,14 +15649,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.nl/jobs/companies/datasnipper/senior-product-manager-financial-statement-suite-amsterdam-387483",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-22",
-    "last_action_date": "2026-11-22",
+    "last_action_date": "2026-12-21",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-22",
         "action": "Lead added for Senior Product Manager, Financial Statement Suite at Datasnipper (Amsterdam). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-21",
+        "action": "Generated tailored application kit & cover letter (Datasnipper_Senior_Product_Manager_Financial_Statement_Suite.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -15687,14 +15695,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.fr/jobs/companies/exotec/senior-product-manager-asrs-lille-29722",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-23",
-    "last_action_date": "2026-11-23",
+    "last_action_date": "2026-12-21",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-23",
         "action": "Lead added for Senior Product Manager - ASRS at Exotec (Lille, France). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-21",
+        "action": "Generated tailored application kit & cover letter (Exotec_Senior_Product_Manager_-_ASRS.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -15706,14 +15718,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.com/jobs/companies/beo-energy/technical-product-manager-local-control-system-munich-451595",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-24",
-    "last_action_date": "2026-11-24",
+    "last_action_date": "2026-12-21",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-24",
         "action": "Lead added for Technical Product Manager - Local Control System at Beo Energy (Munich). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-21",
+        "action": "Generated tailored application kit & cover letter (Beo_Energy_Technical_Product_Manager_-_Local_Control_System.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -15748,14 +15764,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.fr/jobs/companies/mistralai/product-manager-storage-paris-209724",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-24",
-    "last_action_date": "2026-11-24",
+    "last_action_date": "2026-12-21",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-24",
         "action": "Lead added for Product Manager - Storage at Mistral.ai (Paris). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-21",
+        "action": "Generated tailored application kit & cover letter (Mistral_ai_Product_Manager_-_Storage.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -18348,6 +18368,44 @@
       {
         "date": "2026-12-20",
         "action": "Lead added for Product Manager at Super Dispatch (Europe). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_624675ba",
+    "company": "Lucid Labs",
+    "role": "AI Product Manager - Kundenprojekte",
+    "location": "Berlin",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/lucid-labs/ai-product-manager-kundenprojekte-berlin-274017",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-21",
+    "last_action_date": "2026-12-21",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-21",
+        "action": "Lead added for AI Product Manager - Kundenprojekte at Lucid Labs (Berlin). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_10a7b72b",
+    "company": "Lupa Pets",
+    "role": "Product Manager",
+    "location": "London",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/lupa-pets/product-manager-london-60289",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-21",
+    "last_action_date": "2026-12-21",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-21",
+        "action": "Lead added for Product Manager at Lupa Pets (London). Initial status: JOB_LINK_SAVED."
       }
     ]
   }
