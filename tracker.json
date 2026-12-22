@@ -15787,14 +15787,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.fr/jobs/companies/mistralai/product-manager-network-paris-483474",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-24",
-    "last_action_date": "2026-11-24",
+    "last_action_date": "2026-12-22",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-24",
         "action": "Lead added for Product Manager - Network at Mistral.ai (Paris). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-22",
+        "action": "Generated tailored application kit & cover letter (Mistral_ai_Product_Manager_-_Network.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -15806,14 +15810,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/senior-product-manager-bookkeeping-paris-156864",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-24",
-    "last_action_date": "2026-11-24",
+    "last_action_date": "2026-12-22",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-24",
         "action": "Lead added for Senior Product Manager - Bookkeeping at Pennylane SAS (Paris). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-22",
+        "action": "Generated tailored application kit & cover letter (Pennylane_SAS_Senior_Product_Manager_-_Bookkeeping.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -15825,14 +15833,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.fr/jobs/companies/hubvisory/product-manager-h-f-paris-4137",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-24",
-    "last_action_date": "2026-11-24",
+    "last_action_date": "2026-12-22",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-24",
         "action": "Lead added for Product Manager - H/F at Hubvisory (Paris, Île-de-France, France). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-22",
+        "action": "Generated tailored application kit & cover letter (Hubvisory_Product_Manager_-_H_F.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -15844,14 +15856,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.fr/jobs/companies/hubvisory/product-manager-f-h-paris-315479",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-24",
-    "last_action_date": "2026-11-24",
+    "last_action_date": "2026-12-22",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-24",
         "action": "Lead added for Product Manager F/H at Hubvisory (Paris, Île-de-France, France). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-22",
+        "action": "Generated tailored application kit & cover letter (Hubvisory_Product_Manager_F_H.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -15909,14 +15925,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.fr/jobs/companies/lemlist/founding-product-manager-claap-europe-255860",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-25",
-    "last_action_date": "2026-11-25",
+    "last_action_date": "2026-12-22",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-25",
         "action": "Lead added for Founding Product Manager - Claap at Lemlist (European Union). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-22",
+        "action": "Generated tailored application kit & cover letter (Lemlist_Founding_Product_Manager_-_Claap.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -18406,6 +18426,158 @@
       {
         "date": "2026-12-21",
         "action": "Lead added for Product Manager at Lupa Pets (London). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_41ed7bdb",
+    "company": "mozilla",
+    "role": "Staff Product Manager - Firefox Enterprise",
+    "location": "",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/mozilla/staff-product-manager-firefox-enterprise-122256",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-22",
+    "last_action_date": "2026-12-22",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-22",
+        "action": "Lead added for Staff Product Manager - Firefox Enterprise at mozilla (). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_81dceb62",
+    "company": "Lovehoney Group",
+    "role": "Senior Technical Product Owner - Data",
+    "location": "Berlin",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/lovehoney-group/senior-technical-product-owner-data-berlin-144428",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-22",
+    "last_action_date": "2026-12-22",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-22",
+        "action": "Lead added for Senior Technical Product Owner - Data at Lovehoney Group (Berlin). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_5b3c3607",
+    "company": "Nscaleoperationsukltd",
+    "role": "Senior Product Manager, Platform",
+    "location": "",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/nscaleoperationsukltd/senior-product-manager-platform-382204",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-22",
+    "last_action_date": "2026-12-22",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-22",
+        "action": "Lead added for Senior Product Manager, Platform at Nscaleoperationsukltd (). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_df9b98d8",
+    "company": "Gigaton",
+    "role": "Product Manager",
+    "location": "London",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/gigaton/product-manager-london-294818",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-22",
+    "last_action_date": "2026-12-22",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-22",
+        "action": "Lead added for Product Manager at Gigaton (London). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_c4ea9202",
+    "company": "gitlab",
+    "role": "Principal Product Manager, AI Software Factory",
+    "location": "Remote",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-principal-product-manager-ai-software-factory-154554",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-22",
+    "last_action_date": "2026-12-22",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-22",
+        "action": "Lead added for Principal Product Manager, AI Software Factory at gitlab (Remote). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_e103b498",
+    "company": "okta",
+    "role": "Staff Product Manager",
+    "location": "",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/okta/staff-product-manager-17928",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-22",
+    "last_action_date": "2026-12-22",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-22",
+        "action": "Lead added for Staff Product Manager at okta (). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_e0d522af",
+    "company": "Referralsuseonly",
+    "role": "Senior Product Manager (Product Operations and Analytics) - Security Solutions",
+    "location": "",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/referralsuseonly/senior-product-manager-product-operations-and-analytics-security-solutions-459224",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-22",
+    "last_action_date": "2026-12-22",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-22",
+        "action": "Lead added for Senior Product Manager (Product Operations and Analytics) - Security Solutions at Referralsuseonly (). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_22b85cb4",
+    "company": "Athora Netherlands",
+    "role": "Product Manager Investments",
+    "location": "Amsterdam, Noord-Holland, Nederland",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.nl/jobs/companies/athora-netherlands/product-manager-investments-amsterdam-110168",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-22",
+    "last_action_date": "2026-12-22",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-22",
+        "action": "Lead added for Product Manager Investments at Athora Netherlands (Amsterdam, Noord-Holland, Nederland). Initial status: JOB_LINK_SAVED."
       }
     ]
   }
