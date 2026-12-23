@@ -15948,14 +15948,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.fr/jobs/companies/mirakllabs/product-manager-freelance-paris-67449",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-25",
-    "last_action_date": "2026-11-25",
+    "last_action_date": "2026-12-23",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-25",
         "action": "Lead added for Product Manager (Freelance) at mirakllabs (Paris). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-23",
+        "action": "Generated tailored application kit & cover letter (mirakllabs_Product_Manager_Freelance.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -15986,14 +15990,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.com/jobs/companies/stackfuel/product-lead-geforderte-weiterbildung-berlin-205721",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-26",
-    "last_action_date": "2026-11-26",
+    "last_action_date": "2026-12-23",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-26",
         "action": "Lead added for Product Lead - Geförderte Weiterbildung (m/w/d) at Stackfuel (Berlin). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-23",
+        "action": "Generated tailored application kit & cover letter (Stackfuel_Product_Lead_-_Geförderte_Weiterbildung_m_w_d.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -16062,14 +16070,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/fosphamarketing/product-manager-london-444159",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-26",
-    "last_action_date": "2026-11-26",
+    "last_action_date": "2026-12-23",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-26",
         "action": "Lead added for Product Manager at Fosphamarketing (London). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-23",
+        "action": "Generated tailored application kit & cover letter (Fosphamarketing_Product_Manager.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -16081,14 +16093,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.fr/jobs/companies/pigment/senior-product-manager-datafetch-paris-237181",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-26",
-    "last_action_date": "2026-11-26",
+    "last_action_date": "2026-12-23",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-26",
         "action": "Lead added for Senior Product Manager (DataFetch) at Pigment (Paris). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-23",
+        "action": "Generated tailored application kit & cover letter (Pigment_Senior_Product_Manager_DataFetch.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -16100,14 +16116,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.com/jobs/companies/intercom/staff-product-manager-customer-agent-team-berlin-490365",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-27",
-    "last_action_date": "2026-11-27",
+    "last_action_date": "2026-12-23",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-27",
         "action": "Lead added for Staff Product Manager (Customer Agent Team) at intercom (Berlin). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-23",
+        "action": "Generated tailored application kit & cover letter (intercom_Staff_Product_Manager_Customer_Agent_Team.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -18578,6 +18598,158 @@
       {
         "date": "2026-12-22",
         "action": "Lead added for Product Manager Investments at Athora Netherlands (Amsterdam, Noord-Holland, Nederland). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_756f4afe",
+    "company": "Lyft",
+    "role": "Senior Product Manager - Invoicing and Partner Payouts (m/f/d)",
+    "location": "Berlin",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/lyft/senior-product-manager-invoicing-and-partner-payouts-berlin-151604",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-23",
+    "last_action_date": "2026-12-23",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-23",
+        "action": "Lead added for Senior Product Manager - Invoicing and Partner Payouts (m/f/d) at Lyft (Berlin). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_26f7edfb",
+    "company": "EMIL Group GmbH",
+    "role": "Staff Technical Product Manager Data & AI (w/m/d/x)",
+    "location": "Berlin",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/emil-group-gmbh/staff-technical-product-manager-data-ai-x-berlin-118461",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-23",
+    "last_action_date": "2026-12-23",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-23",
+        "action": "Lead added for Staff Technical Product Manager Data & AI (w/m/d/x) at EMIL Group GmbH (Berlin). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_bd62b578",
+    "company": "EMIL Group GmbH",
+    "role": "Principal Technical Product Manager Platform (w/m/d/x)",
+    "location": "Berlin",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/emil-group-gmbh/principal-technical-product-manager-platform-x-berlin-38349",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-23",
+    "last_action_date": "2026-12-23",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-23",
+        "action": "Lead added for Principal Technical Product Manager Platform (w/m/d/x) at EMIL Group GmbH (Berlin). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_09683b32",
+    "company": "EMIL Group GmbH",
+    "role": "Senior Product Manager Data (w/m/d/x)",
+    "location": "Berlin",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/emil-group-gmbh/senior-product-manager-data-x-berlin-163520",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-23",
+    "last_action_date": "2026-12-23",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-23",
+        "action": "Lead added for Senior Product Manager Data (w/m/d/x) at EMIL Group GmbH (Berlin). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_92460048",
+    "company": "Paddle",
+    "role": "Senior Product Manager (Seller Risk)",
+    "location": "UK",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/paddle/senior-product-manager-seller-risk-uk-187489",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-23",
+    "last_action_date": "2026-12-23",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-23",
+        "action": "Lead added for Senior Product Manager (Seller Risk) at Paddle (UK). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_4d7067b9",
+    "company": "Hilobyaktiia",
+    "role": "Senior Product Manager (m/f/d)",
+    "location": "France",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.fr/jobs/companies/hilobyaktiia/remote-senior-product-manager-france-111767",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-23",
+    "last_action_date": "2026-12-23",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-23",
+        "action": "Lead added for Senior Product Manager (m/f/d) at Hilobyaktiia (France). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_c531d1b9",
+    "company": "Elastic",
+    "role": "Senior Product Manager (Product Operations and Analytics) - Security Solutions",
+    "location": "",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.ch/jobs/companies/elastic/senior-product-manager-product-operations-and-analytics-security-solutions-131227",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-23",
+    "last_action_date": "2026-12-23",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-23",
+        "action": "Lead added for Senior Product Manager (Product Operations and Analytics) - Security Solutions at Elastic (). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_1cfc6a0c",
+    "company": "GreenFlux",
+    "role": "Senior Product Manager",
+    "location": "Amsterdam, Noord-Holland, Netherlands",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.nl/jobs/companies/greenflux/senior-product-manager-amsterdam-383865",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-23",
+    "last_action_date": "2026-12-23",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-23",
+        "action": "Lead added for Senior Product Manager at GreenFlux (Amsterdam, Noord-Holland, Netherlands). Initial status: JOB_LINK_SAVED."
       }
     ]
   }
