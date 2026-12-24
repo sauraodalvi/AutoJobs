@@ -15971,14 +15971,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.nl/jobs/companies/vinteden/product-manager-marketplace-amsterdam-352979",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-25",
-    "last_action_date": "2026-11-25",
+    "last_action_date": "2026-12-24",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-25",
         "action": "Lead added for Product Manager, Marketplace at Vinteden (Amsterdam). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-24",
+        "action": "Generated tailored application kit & cover letter (Vinteden_Product_Manager_Marketplace.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -16013,14 +16017,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/nmi/remote-senior-product-owner-355662",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-26",
-    "last_action_date": "2026-11-26",
+    "last_action_date": "2026-12-24",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-26",
         "action": "Lead added for Senior Product Owner at Nmi (Remote). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-24",
+        "action": "Generated tailored application kit & cover letter (Nmi_Senior_Product_Owner.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -16032,14 +16040,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/blenheimchalcot/fospha-product-manager-london-287894",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-26",
-    "last_action_date": "2026-11-26",
+    "last_action_date": "2026-12-24",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-26",
         "action": "Lead added for Fospha - Product Manager at Blenheimchalcot (London). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-24",
+        "action": "Generated tailored application kit & cover letter (Blenheimchalcot_Fospha_-_Product_Manager.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -16051,14 +16063,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/wheely/product-manager-technical-london-389605",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-26",
-    "last_action_date": "2026-11-26",
+    "last_action_date": "2026-12-24",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-26",
         "action": "Lead added for Product Manager, Technical at Wheely (London). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-24",
+        "action": "Generated tailored application kit & cover letter (Wheely_Product_Manager_Technical.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -16158,14 +16174,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.com/jobs/companies/clarilab-gmbh-cokg/senior-product-managerin-kyc-frankfurt-am-main-251260",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-27",
-    "last_action_date": "2026-11-27",
+    "last_action_date": "2026-12-24",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-27",
         "action": "Lead added for (Senior) Product Manager:in KYC (m/w/d) at ClariLab GmbH & Co.KG (Frankfurt am Main). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-24",
+        "action": "Generated tailored application kit & cover letter (ClariLab_GmbH_Co_KG_Senior_Product_Manager_in_KYC_m_w_d.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -18750,6 +18770,101 @@
       {
         "date": "2026-12-23",
         "action": "Lead added for Senior Product Manager at GreenFlux (Amsterdam, Noord-Holland, Netherlands). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_17a03539",
+    "company": "Quantum-Systems GmbH",
+    "role": "Product Manager (m/f/d) - Air, Land & Sea",
+    "location": "Gilching, Bayern, Germany",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/product-manager-air-land-sea-gilching-466474",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-24",
+    "last_action_date": "2026-12-24",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-24",
+        "action": "Lead added for Product Manager (m/f/d) - Air, Land & Sea at Quantum-Systems GmbH (Gilching, Bayern, Germany). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_65bc52c0",
+    "company": "Singu",
+    "role": "Senior Product Manager - Healthcare UK",
+    "location": "UK - London",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/singu/senior-product-manager-healthcare-uk-london-163558",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-24",
+    "last_action_date": "2026-12-24",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-24",
+        "action": "Lead added for Senior Product Manager - Healthcare UK at Singu (UK - London). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_38f4cc2c",
+    "company": "SFEIR",
+    "role": "AI Product Builder / AI Product Manager",
+    "location": "Paris",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.fr/jobs/companies/sfeir/ai-product-builder-ai-product-manager-paris-492746",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-24",
+    "last_action_date": "2026-12-24",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-24",
+        "action": "Lead added for AI Product Builder / AI Product Manager at SFEIR (Paris). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_f2df535f",
+    "company": "Bigblue",
+    "role": "Product Manager Senior",
+    "location": "Paris",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.fr/jobs/companies/bigblue/product-manager-senior-paris-402453",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-24",
+    "last_action_date": "2026-12-24",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-24",
+        "action": "Lead added for Product Manager Senior at Bigblue (Paris). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_1c6a1e62",
+    "company": "Sunrise Group",
+    "role": "Senior Product Manager - Billing & Revenue Cycle Management",
+    "location": "",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.fr/jobs/companies/sunrise-group/senior-product-manager-billing-revenue-cycle-management-130653",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-24",
+    "last_action_date": "2026-12-24",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-24",
+        "action": "Lead added for Senior Product Manager - Billing & Revenue Cycle Management at Sunrise Group (). Initial status: JOB_LINK_SAVED."
       }
     ]
   }
