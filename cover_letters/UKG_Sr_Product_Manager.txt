@@ -2,18 +2,19 @@
 COVER LETTER & APPLICATION KIT
 Target: Sr Product Manager at UKG
 Apply Link: https://www.linkedin.com/jobs/view/4452989378
-Date Generated: 2026-12-23
+Date Generated: 2026-12-25
 ============================================================
 
-Saurao Dalvi  
-Pune, Maharashtra | +91-XXXXXXXXXX | saurao.dalvi@email.com | https://sauraodalvi.netlify.app/ | https://www.linkedin.com/in/saurao-dalvi/
+Dear Hiring Team at UKG,
 
-**Hiring Team, UKG**  
-**Re: Sr Product Manager (Remote)**
+I am writing to express my strong interest in the Sr Product Manager position. With over 3 years of experience as an AI Product Manager, I specialize in 0-to-1 product strategy, LLM-powered workflows, and taking SaaS platforms from concept to commercial scale.
 
-As an AI **Product Manager** with 3+ years of 0-to-1 execution across drone autonomy, healthcare SaaS, and enterprise security, I am energized by UKG’s mission to inspire every organization to become a great place to work through HCM innovation. My background building LLM-powered workflows, agentic systems, and developer-facing CLIs at FlytBase aligns directly with your need for a **Product Manager** who can translate complex AI capabilities into scalable, customer-centric HCM solutions. I thrive in remote-first, high-autonomy environments where technical depth drives product strategy, making me an immediate contributor to your roadmap.
+In my previous roles at FlytBase, CrelioHealth, and Sprinto, I led cross-functional teams to build AI workflows, mobile/web platforms, and enterprise solutions that accelerated MRR growth and reduced operational friction by over 50%. My background in Product Manager directly aligns with UKG's technical and product ambitions.
 
-At FlytBase, I owned the 0-to-1 roadmap and launch of **Prediq (AI Drone SaaS)**, scaling to **~$6K MRR** by defining pricing, GTM, and user onboarding for enterprise fleets. At CrelioHealth, I spearheaded **Smart Reports**, increasing lab revenue by **~$2,000 MRR per lab** and cutting patient registration time by **58%** and sample turnaround by **18%** via custom AI prompt pipelines. At Sprinto, I automated cross-app compliance workflows using Python, Zapier, and Make, reducing manual audit prep by 40%. I have independently shipped AI-native products—**Hidden Jobs (50K+ live ATS jobs indexed)** and **Stare V2
+I would welcome the opportunity to discuss how my AI product leadership can drive immediate growth for UKG.
+
+Sincerely,
+Saurao Dalvi
 
 ============================================================
 CANDIDATE CONTACT SUMMARY:

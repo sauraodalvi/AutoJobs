@@ -16155,14 +16155,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.com/jobs/companies/intercom/senior-product-manager-customer-agent-team-berlin-5397",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-27",
-    "last_action_date": "2026-11-27",
+    "last_action_date": "2026-12-25",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-27",
         "action": "Lead added for Senior Product Manager (Customer Agent Team) Berlin at intercom (Berlin). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-25",
+        "action": "Generated tailored application kit & cover letter (intercom_Senior_Product_Manager_Customer_Agent_Team_Berlin.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -16197,14 +16201,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.com/jobs/companies/idnow/senior-product-manager-berlin-berlin-munchen-bavaria-244289",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-27",
-    "last_action_date": "2026-11-27",
+    "last_action_date": "2026-12-25",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-27",
         "action": "Lead added for Senior Product Manager (f/m/d) at idnow (Berlin, Berlin; München, Bavaria). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-25",
+        "action": "Generated tailored application kit & cover letter (idnow_Senior_Product_Manager_f_m_d.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -16235,14 +16243,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/spruce/senior-product-manager-london-75312",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-27",
-    "last_action_date": "2026-11-27",
+    "last_action_date": "2026-12-25",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-27",
         "action": "Lead added for Senior Product Manager at Spruce (London). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-25",
+        "action": "Generated tailored application kit & cover letter (Spruce_Senior_Product_Manager.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -16273,14 +16285,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.nl/jobs/companies/nivoda/senior-product-manager-fulfilment-amsterdam-439587",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-27",
-    "last_action_date": "2026-11-27",
+    "last_action_date": "2026-12-25",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-27",
         "action": "Lead added for Senior Product Manager, Fulfilment at Nivoda (Amsterdam). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-25",
+        "action": "Generated tailored application kit & cover letter (Nivoda_Senior_Product_Manager_Fulfilment.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -16330,14 +16346,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.com/jobs/companies/autoscout24/lead-product-manager-ai-110183",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-29",
-    "last_action_date": "2026-11-29",
+    "last_action_date": "2026-12-25",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-29",
         "action": "Lead added for Lead Product Manager, AI (m/f/d) at autoscout24 (). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-25",
+        "action": "Generated tailored application kit & cover letter (autoscout24_Lead_Product_Manager_AI_m_f_d.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -18865,6 +18885,120 @@
       {
         "date": "2026-12-24",
         "action": "Lead added for Senior Product Manager - Billing & Revenue Cycle Management at Sunrise Group (). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_d5c57552",
+    "company": "Eleve Talent",
+    "role": "Endear - Product Manager",
+    "location": "Remote",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/eleve-talent/remote-endear-product-manager-222971",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-25",
+    "last_action_date": "2026-12-25",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-25",
+        "action": "Lead added for Endear - Product Manager at Eleve Talent (Remote). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_8f47e820",
+    "company": "Constructor",
+    "role": "Senior Product Manager: Agent Tools",
+    "location": "Remote",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/constructor/senior-product-manager-agent-tools-munich-394177",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-25",
+    "last_action_date": "2026-12-25",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-25",
+        "action": "Lead added for Senior Product Manager: Agent Tools at Constructor (Remote). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_b1425b6f",
+    "company": "Blablacar",
+    "role": "Confirmed Product Manager - Train Supply",
+    "location": "Paris, France",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.fr/jobs/companies/blablacar/confirmed-product-manager-train-supply-paris-france-354892",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-25",
+    "last_action_date": "2026-12-25",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-25",
+        "action": "Lead added for Confirmed Product Manager - Train Supply at Blablacar (Paris, France). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_dcc7d5b0",
+    "company": "Odaseva",
+    "role": "Technical Product Owner",
+    "location": "Paris",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.fr/jobs/companies/odaseva/technical-product-owner-paris-427306",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-25",
+    "last_action_date": "2026-12-25",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-25",
+        "action": "Lead added for Technical Product Owner at Odaseva (Paris). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_3f2580d3",
+    "company": "Flexport",
+    "role": "Group Product Manager",
+    "location": "Amsterdam",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.nl/jobs/companies/flexport/group-product-manager-amsterdam-386548",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-25",
+    "last_action_date": "2026-12-25",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-25",
+        "action": "Lead added for Group Product Manager at Flexport (Amsterdam). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_3fb23d92",
+    "company": "Suitsupply",
+    "role": "Product Manager - Customer Operations",
+    "location": "Amsterdam",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.nl/jobs/companies/suitsupply/product-manager-customer-operations-amsterdam-65374",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-25",
+    "last_action_date": "2026-12-25",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-25",
+        "action": "Lead added for Product Manager - Customer Operations at Suitsupply (Amsterdam). Initial status: JOB_LINK_SAVED."
       }
     ]
   }
