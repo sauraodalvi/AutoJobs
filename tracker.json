@@ -16224,14 +16224,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/intercom/senior-forward-deployed-product-manager-london-424910",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-27",
-    "last_action_date": "2026-11-27",
+    "last_action_date": "2026-12-26",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-27",
         "action": "Lead added for Senior Forward Deployed Product Manager (London) at intercom (London). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-26",
+        "action": "Generated tailored application kit & cover letter (intercom_Senior_Forward_Deployed_Product_Manager_London.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -16266,14 +16270,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.fr/jobs/companies/outsight/senior-product-manager-paris-357877",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-27",
-    "last_action_date": "2026-11-27",
+    "last_action_date": "2026-12-26",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-27",
         "action": "Lead added for Senior Product Manager at Outsight (Paris). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-26",
+        "action": "Generated tailored application kit & cover letter (Outsight_Senior_Product_Manager.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -16308,14 +16316,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.com/jobs/companies/n8n/group-product-manager-ai-experience-germany-117123",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-28",
-    "last_action_date": "2026-11-28",
+    "last_action_date": "2026-12-26",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-28",
         "action": "Lead added for Group Product Manager - AI Experience at N8N (Germany). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-26",
+        "action": "Generated tailored application kit & cover letter (N8N_Group_Product_Manager_-_AI_Experience.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -16327,14 +16339,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.com/jobs/companies/roompricegenie/remote-sr-product-manager-43710",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-28",
-    "last_action_date": "2026-11-28",
+    "last_action_date": "2026-12-26",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-28",
         "action": "Lead added for Remote Sr. Product Manager (m/f/d) at Roompricegenie (Remote Germany). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-26",
+        "action": "Generated tailored application kit & cover letter (Roompricegenie_Remote_Sr_Product_Manager_m_f_d.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -16369,14 +16385,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.nl/jobs/companies/keylane/product-manager-ai-utrecht-231554",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-29",
-    "last_action_date": "2026-11-29",
+    "last_action_date": "2026-12-26",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-29",
         "action": "Lead added for Product Manager AI at Keylane (Utrecht, Netherlands). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-26",
+        "action": "Generated tailored application kit & cover letter (Keylane_Product_Manager_AI.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -18999,6 +19019,120 @@
       {
         "date": "2026-12-25",
         "action": "Lead added for Product Manager - Customer Operations at Suitsupply (Amsterdam). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_a20827a6",
+    "company": "Qorelo",
+    "role": "Head of Product - SAP (f/m/d)",
+    "location": "Berlin",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/qorelo/head-of-product-sap-berlin-91297",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-26",
+    "last_action_date": "2026-12-26",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-26",
+        "action": "Lead added for Head of Product - SAP (f/m/d) at Qorelo (Berlin). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_e5f5c167",
+    "company": "Creatoriq",
+    "role": "Product Manager, Messaging",
+    "location": "London",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/creatoriq/product-manager-messaging-london-380768",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-26",
+    "last_action_date": "2026-12-26",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-26",
+        "action": "Lead added for Product Manager, Messaging at Creatoriq (London). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_2aea8cba",
+    "company": "Telnyx",
+    "role": "Technical Product Manager, Developer Experience & Product-Led Growth",
+    "location": "London",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/telnyx/technical-product-manager-developer-experience-product-led-growth-london-112870",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-26",
+    "last_action_date": "2026-12-26",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-26",
+        "action": "Lead added for Technical Product Manager, Developer Experience & Product-Led Growth at Telnyx (London). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_9e75b5e8",
+    "company": "Dashlane",
+    "role": "Staff Product Manager, AI Agents & Assistants",
+    "location": "Paris",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.fr/jobs/companies/dashlane/staff-product-manager-ai-agents-assistants-paris-203845",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-26",
+    "last_action_date": "2026-12-26",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-26",
+        "action": "Lead added for Staff Product Manager, AI Agents & Assistants at Dashlane (Paris). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_c7e621fc",
+    "company": "Pennylane SAS",
+    "role": "Group Product Manager 🇫🇷",
+    "location": "All France (remote)",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/group-product-manager-paris-173600",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-26",
+    "last_action_date": "2026-12-26",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-26",
+        "action": "Lead added for Group Product Manager 🇫🇷 at Pennylane SAS (All France (remote)). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_6827d334",
+    "company": "AA Inclusion",
+    "role": "Agile Product Manager- Senior Manager, Transformation (Remote",
+    "location": "Remote",
+    "contact_name": "Hiring Manager",
+    "contact_email": "",
+    "apply_url": "",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-26",
+    "last_action_date": "2026-12-26",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-26",
+        "action": "Lead added for Agile Product Manager- Senior Manager, Transformation (Remote at AA Inclusion (Remote). Initial status: JOB_LINK_SAVED."
       }
     ]
   }
