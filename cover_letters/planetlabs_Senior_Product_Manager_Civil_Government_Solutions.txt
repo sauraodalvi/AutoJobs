@@ -1,0 +1,18 @@
+============================================================
+COVER LETTER & APPLICATION KIT
+Target: Senior Product Manager, Civil Government Solutions at planetlabs
+Apply Link: https://www.arbeitnow.com/jobs/companies/planetlabs/senior-product-manager-civil-government-solutions-berlin-496972
+Date Generated: 2026-12-27
+============================================================
+
+Dear Hiring Manager,
+
+As an AI Product Manager with over three years of 0-to-1 experience in drone autonomy and SaaS, I am writing to express my strong interest in the Senior Product Manager, Civil Government Solutions role at Planet Labs. Having built AI-native products at FlytBase and led roadmaps that translate complex data into actionable insights, I am eager to apply my expertise to Planet's mission of making satellite data accessible and actionable for civil government agencies. My background in drone autonomy and geospatial SaaS directly aligns with Planet's product vision of delivering high-frequency, reliable data solutions to drive critical decision-making.
+
+Throughout my career as a Product Manager, I have consistently delivered measurable impact by shipping 0-to-1 products and optimizing existing workflows. At FlytBase, I owned the roadmap and launch of an AI drone SaaS product, growing it to ~$6K MRR, while at CrelioHealth, I drove a roadmap that increased lab revenue by ~$2,000 MRR per lab. I have also implemented LLM-powered workflows and custom AI prompt pipelines that cut patient registration time by 58% and sample
+
+============================================================
+CANDIDATE CONTACT SUMMARY:
+Name: Saurao Dalvi
+Email: sauraodalvi97@gmail.com
+Resume: /home/runner/work/AutoJobs/AutoJobs/Saurao_Dalvi_Resume.pdf

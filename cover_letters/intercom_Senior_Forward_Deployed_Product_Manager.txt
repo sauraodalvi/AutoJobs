@@ -1,0 +1,28 @@
+============================================================
+COVER LETTER & APPLICATION KIT
+Target: Senior Forward Deployed Product Manager at intercom
+Apply Link: https://www.arbeitnow.co.uk/jobs/companies/intercom/senior-forward-deployed-product-manager-london-381926
+Date Generated: 2026-12-27
+============================================================
+
+**Saurao Dalvi**
+[Phone Number] | [Email Address]
+[LinkedIn Profile URL] | [Portfolio URL]
+
+**To the Intercom Hiring Team,**
+
+Intercom is currently defining the frontier of AI-first customer service, and I am eager to contribute to this evolution as a Senior Forward Deployed Product Manager. As an AI Product Manager with over 3 years of experience building 0-to-1 technical products, I specialize in bridging the gap between complex engineering capabilities and high-impact customer outcomes. My background as both a Product Manager and an AI Engineer allows me to navigate the technical nuances of agentic systems and LLM-powered workflows while maintaining a relentless focus on user experience and business value—a duality that aligns perfectly with Intercom’s mission to automate increasingly complex customer interactions.
+
+Throughout my career at FlytBase, CrelioHealth, and Sprinto, I have consistently delivered scalable, revenue-driving solutions. At FlytBase, I owned the 0-to-1 roadmap for Prediq, an AI-driven drone SaaS that scaled to ~$6K MRR. My approach combines deep technical execution with strategic product management; for instance, at CrelioHealth, I engineered custom AI prompt pipelines that reduced patient registration time by 58% and improved sample turnaround by 18%, directly contributing to a ~$2,000 MRR increase per lab. Whether building developer CLIs or deploying agentic workflows to automate enterprise security processes, I thrive in high-stakes environments where the Product Manager must act as a technical architect to solve real-world customer friction.
+
+I am deeply impressed by Intercom’s transition toward an AI-native platform and am confident that my experience in deploying frontier AI models into production will drive immediate value for your forward-deployed initiatives. I look forward to the opportunity to discuss how my technical product leadership can help scale Intercom’s next generation of intelligent automation.
+
+Best regards,
+
+**Saurao Dalvi**
+
+============================================================
+CANDIDATE CONTACT SUMMARY:
+Name: Saurao Dalvi
+Email: sauraodalvi97@gmail.com
+Resume: /home/runner/work/AutoJobs/AutoJobs/Saurao_Dalvi_Resume.pdf

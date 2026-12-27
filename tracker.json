@@ -16427,14 +16427,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.com/jobs/companies/planetlabs/senior-product-manager-civil-government-solutions-berlin-496972",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-12-03",
-    "last_action_date": "2026-12-03",
+    "last_action_date": "2026-12-27",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-12-03",
         "action": "Lead added for Senior Product Manager, Civil Government Solutions at planetlabs (Berlin). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-27",
+        "action": "Generated tailored application kit & cover letter (planetlabs_Senior_Product_Manager_Civil_Government_Solutions.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -16484,14 +16488,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/intercom/senior-forward-deployed-product-manager-london-381926",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-12-03",
-    "last_action_date": "2026-12-03",
+    "last_action_date": "2026-12-27",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-12-03",
         "action": "Lead added for Senior Forward Deployed Product Manager at intercom (London). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-27",
+        "action": "Generated tailored application kit & cover letter (intercom_Senior_Forward_Deployed_Product_Manager.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -16503,14 +16511,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/hive-autonomy/head-of-production-london-474387",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-12-03",
-    "last_action_date": "2026-12-03",
+    "last_action_date": "2026-12-27",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-12-03",
         "action": "Lead added for Head of Production at Hive Autonomy (London). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-27",
+        "action": "Generated tailored application kit & cover letter (Hive_Autonomy_Head_of_Production.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -16522,14 +16534,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.fr/jobs/companies/solteo/product-manager-cdi-paris-326432",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-12-03",
-    "last_action_date": "2026-12-03",
+    "last_action_date": "2026-12-27",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-12-03",
         "action": "Lead added for Product Manager - CDI at Solteo (Paris). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-27",
+        "action": "Generated tailored application kit & cover letter (Solteo_Product_Manager_-_CDI.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -16541,14 +16557,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.fr/jobs/companies/chargepoint/lead-product-manager-fleet-vertical-europe-114212",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-12-03",
-    "last_action_date": "2026-12-03",
+    "last_action_date": "2026-12-27",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-12-03",
         "action": "Lead added for Lead Product Manager-Fleet Vertical (Europe) at chargepoint (). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-27",
+        "action": "Generated tailored application kit & cover letter (chargepoint_Lead_Product_Manager-Fleet_Vertical_Europe.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -19133,6 +19153,101 @@
       {
         "date": "2026-12-26",
         "action": "Lead added for Agile Product Manager- Senior Manager, Transformation (Remote at AA Inclusion (Remote). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_571fdc2a",
+    "company": "Auto Gestalt",
+    "role": "Product Manager",
+    "location": "Berlin",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto-gestalt/product-manager-berlin-351333",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-27",
+    "last_action_date": "2026-12-27",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-27",
+        "action": "Lead added for Product Manager at Auto Gestalt (Berlin). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_9ec1b8a8",
+    "company": "Secfix",
+    "role": "Head of Product Engineering",
+    "location": "Remote - Munich",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/secfix/head-of-product-engineering-munich-58472",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-27",
+    "last_action_date": "2026-12-27",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-27",
+        "action": "Lead added for Head of Product Engineering at Secfix (Remote - Munich). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_88b41598",
+    "company": "Theodo",
+    "role": "Product Manager - CDI Paris - Theodo RetailTech",
+    "location": "Paris",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.fr/jobs/companies/theodo/product-manager-cdi-paris-theodo-retailtech-163109",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-27",
+    "last_action_date": "2026-12-27",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-27",
+        "action": "Lead added for Product Manager - CDI Paris - Theodo RetailTech at Theodo (Paris). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_c008af0d",
+    "company": "Vio",
+    "role": "Head of Product Experience",
+    "location": "Amsterdam / Remote",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.nl/jobs/companies/vio/head-of-product-experience-amsterdam-185380",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-27",
+    "last_action_date": "2026-12-27",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-27",
+        "action": "Lead added for Head of Product Experience at Vio (Amsterdam / Remote). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_b0ed5b2d",
+    "company": "SiteMinder",
+    "role": "Product Manager",
+    "location": "Pune Division, Maharashtra, India",
+    "contact_name": "Hiring Team",
+    "contact_email": "",
+    "apply_url": "https://www.linkedin.com/jobs/view/4477310393",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-27",
+    "last_action_date": "2026-12-27",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-27",
+        "action": "Lead added for Product Manager at SiteMinder (Pune Division, Maharashtra, India). Initial status: JOB_LINK_SAVED."
       }
     ]
   }
