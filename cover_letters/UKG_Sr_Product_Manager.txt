@@ -2,19 +2,12 @@
 COVER LETTER & APPLICATION KIT
 Target: Sr Product Manager at UKG
 Apply Link: https://www.linkedin.com/jobs/view/4452989378
-Date Generated: 2026-12-25
+Date Generated: 2026-12-28
 ============================================================
 
-Dear Hiring Team at UKG,
+**Paragraph 1: High-Energy Introduction**
 
-I am writing to express my strong interest in the Sr Product Manager position. With over 3 years of experience as an AI Product Manager, I specialize in 0-to-1 product strategy, LLM-powered workflows, and taking SaaS platforms from concept to commercial scale.
-
-In my previous roles at FlytBase, CrelioHealth, and Sprinto, I led cross-functional teams to build AI workflows, mobile/web platforms, and enterprise solutions that accelerated MRR growth and reduced operational friction by over 50%. My background in Product Manager directly aligns with UKG's technical and product ambitions.
-
-I would welcome the opportunity to discuss how my AI product leadership can drive immediate growth for UKG.
-
-Sincerely,
-Saurao Dalvi
+As an AI Product Manager with 3+ years of experience architecting 0-to-1 products, I am thrilled to align my expertise in AI-native development and product strategy with UKG’s vision for intelligent, human-centric automation. My career has been defined by building from the ground up—shipping AI/automation solutions for drone autonomy, healthcare SaaS, and enterprise security platforms—while leading cross-functional teams through complex technical and market challenges. I am eager to bring this Product Manager mindset
 
 ============================================================
 CANDIDATE CONTACT SUMMARY:

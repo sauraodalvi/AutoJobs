@@ -16408,14 +16408,18 @@
     "contact_name": "Hiring Team",
     "contact_email": "",
     "apply_url": "https://www.linkedin.com/jobs/view/4495097652",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-11-29",
-    "last_action_date": "2026-11-29",
+    "last_action_date": "2026-12-28",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-11-29",
         "action": "Lead added for Sr. Product Manager, Cloud Web Application at Siemens Healthineers (Pune District, Maharashtra, India). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-28",
+        "action": "Generated tailored application kit & cover letter (Siemens_Healthineers_Sr_Product_Manager_Cloud_Web_Application.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -16450,14 +16454,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.com/jobs/companies/freenow/senior-product-manager-invoicing-partner-payouts-berlin-323497",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-12-03",
-    "last_action_date": "2026-12-03",
+    "last_action_date": "2026-12-28",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-12-03",
         "action": "Lead added for Senior Product Manager - Invoicing & Partner Payouts (m/f/d) - Berlin at freenow (Berlin). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-28",
+        "action": "Generated tailored application kit & cover letter (freenow_Senior_Product_Manager_-_Invoicing_Partner_Payouts_m_f_d_-_Berlin.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -16469,14 +16477,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/intercom/senior-product-manager-customer-agent-team-london-81187",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-12-03",
-    "last_action_date": "2026-12-03",
+    "last_action_date": "2026-12-28",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-12-03",
         "action": "Lead added for Senior Product Manager (Customer Agent Team) at intercom (London). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-28",
+        "action": "Generated tailored application kit & cover letter (intercom_Senior_Product_Manager_Customer_Agent_Team.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -16580,14 +16592,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.nl/jobs/companies/crisp/product-manager-operations-amsterdam-337249",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-12-03",
-    "last_action_date": "2026-12-03",
+    "last_action_date": "2026-12-28",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-12-03",
         "action": "Lead added for Product Manager Operations at Crisp (Amsterdam). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-28",
+        "action": "Generated tailored application kit & cover letter (Crisp_Product_Manager_Operations.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -16637,14 +16653,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.com/jobs/companies/taxfix/ai-product-manager-people-intelligence-apps-berlin-273127",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-12-04",
-    "last_action_date": "2026-12-04",
+    "last_action_date": "2026-12-28",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-12-04",
         "action": "Lead added for AI Product Manager (d/f/m) - People Intelligence Apps at Taxfix (Berlin). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-28",
+        "action": "Generated tailored application kit & cover letter (Taxfix_AI_Product_Manager_d_f_m_-_People_Intelligence_Apps.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -19248,6 +19268,101 @@
       {
         "date": "2026-12-27",
         "action": "Lead added for Product Manager at SiteMinder (Pune Division, Maharashtra, India). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_f10f0a20",
+    "company": "Vision Markets - Your global growth in Machine Vision",
+    "role": "Global Product Manager - Machine Vision (m/f/d)",
+    "location": "Berlin",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/vision-markets-your-global-growth-in-machine-vision/global-product-manager-machine-vision-berlin-493764",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-28",
+    "last_action_date": "2026-12-28",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-28",
+        "action": "Lead added for Global Product Manager - Machine Vision (m/f/d) at Vision Markets - Your global growth in Machine Vision (Berlin). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_6eaa9f5a",
+    "company": "Vocca",
+    "role": "Senior Product Manager - €65-80K package + BSPCE",
+    "location": "Paris",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.fr/jobs/companies/vocca/senior-product-manager-eur65-80k-package-bspce-paris-315015",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-28",
+    "last_action_date": "2026-12-28",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-28",
+        "action": "Lead added for Senior Product Manager - €65-80K package + BSPCE at Vocca (Paris). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_e10acdfd",
+    "company": "Akur8",
+    "role": "Pricing Engine Product Manager",
+    "location": "Paris",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.fr/jobs/companies/akur8/pricing-engine-product-manager-paris-47129",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-28",
+    "last_action_date": "2026-12-28",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-28",
+        "action": "Lead added for Pricing Engine Product Manager at Akur8 (Paris). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_102f49a2",
+    "company": "Doma",
+    "role": "Lead Product Manager",
+    "location": "Remote",
+    "contact_name": "Hiring Manager",
+    "contact_email": "",
+    "apply_url": "",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-28",
+    "last_action_date": "2026-12-28",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-28",
+        "action": "Lead added for Lead Product Manager at Doma (Remote). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_a2d25210",
+    "company": "QAD",
+    "role": "Product Manager (Direct Procurement)",
+    "location": "Pune/Pimpri-Chinchwad Area",
+    "contact_name": "Hiring Team",
+    "contact_email": "",
+    "apply_url": "https://www.linkedin.com/jobs/view/4473781497",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-28",
+    "last_action_date": "2026-12-28",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-28",
+        "action": "Lead added for Product Manager (Direct Procurement) at QAD (Pune/Pimpri-Chinchwad Area). Initial status: JOB_LINK_SAVED."
       }
     ]
   }
