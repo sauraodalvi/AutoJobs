@@ -16684,14 +16684,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/affirm/senior-product-manager-61541",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-12-04",
-    "last_action_date": "2026-12-04",
+    "last_action_date": "2026-12-30",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-12-04",
         "action": "Lead added for Senior Product Manager at Affirm (). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-30",
+        "action": "Generated tailored application kit & cover letter (Affirm_Senior_Product_Manager.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -16726,14 +16730,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.fr/jobs/companies/datadog/product-manager-ii-real-user-monitoring-paris-179494",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-12-04",
-    "last_action_date": "2026-12-04",
+    "last_action_date": "2026-12-30",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-12-04",
         "action": "Lead added for Product Manager II - Real User Monitoring at Datadog (Paris). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-30",
+        "action": "Generated tailored application kit & cover letter (Datadog_Product_Manager_II_-_Real_User_Monitoring.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -16745,14 +16753,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.fr/jobs/companies/junior-data-scientist-downstream-demand-forecast-value-chain/group-digital-product-manager-corpops-people-lille-jardin-des-plantes-nord-paris-paris-326831",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-12-04",
-    "last_action_date": "2026-12-04",
+    "last_action_date": "2026-12-30",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-12-04",
         "action": "Lead added for Group Digital Product Manager - CorpOps People (f/m/d) at Junior Data Scientist - Downstream Demand Forecast - Value Chain ... (Lille - Jardin des Plantes, Nord; Paris, Paris). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-30",
+        "action": "Generated tailored application kit & cover letter (Junior_Data_Scientist_-_Downstream_Demand_Forecast_-_Value_Chain_Group_Digital_Product_Manager_-_CorpOps_People_f_m_d.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -16787,14 +16799,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/group-digital-product-manager-corpops-people-lille-jardin-des-plantes-nord-paris-paris-330341",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-12-04",
-    "last_action_date": "2026-12-04",
+    "last_action_date": "2026-12-30",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-12-04",
         "action": "Lead added for Group Digital Product Manager - CorpOps People (f/m/d) at Decathlontechnology (Lille - Jardin des Plantes, Nord; Paris, Paris). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-30",
+        "action": "Generated tailored application kit & cover letter (Decathlontechnology_Group_Digital_Product_Manager_-_CorpOps_People_f_m_d.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -16806,14 +16822,18 @@
     "contact_name": "Hiring Manager",
     "contact_email": "",
     "apply_url": "https://jobicy.com/jobs/158977-senior-card-product-manager",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-12-05",
-    "last_action_date": "2026-12-05",
+    "last_action_date": "2026-12-30",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-12-05",
         "action": "Lead added for Senior Card Product Manager at Binance (Hong Kong,  Singapore (Remote)). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-30",
+        "action": "Generated tailored application kit & cover letter (Binance_Senior_Card_Product_Manager.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -19459,6 +19479,25 @@
       {
         "date": "2026-12-29",
         "action": "Lead added for [VO2 Force] - Product Owner Clienteling at VO2 Group (Paris, France). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_0c392a70",
+    "company": "The New Republic",
+    "role": "Digital Product Manager",
+    "location": "Remote",
+    "contact_name": "Hiring Manager",
+    "contact_email": "",
+    "apply_url": "",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-30",
+    "last_action_date": "2026-12-30",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-30",
+        "action": "Lead added for Digital Product Manager at The New Republic (Remote). Initial status: JOB_LINK_SAVED."
       }
     ]
   }
