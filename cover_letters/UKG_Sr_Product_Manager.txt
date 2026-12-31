@@ -2,6 +2,21 @@
 COVER LETTER & APPLICATION KIT
 Target: Sr Product Manager at UKG
 Apply Link: https://www.linkedin.com/jobs/view/4452989378
-Date Generated: 2026-12-30
+Date Generated: 2026-12-31
 ============================================================
 
+Saurao Dalvi  
+Pune, Maharashtra | +91-XXXXXXXXXX | saurao.dalvi@email.com  
+Portfolio: sauraodalvi.netlify.app | LinkedIn: linkedin.com/in/saurao-dalvi  
+
+**Hiring Team,**
+
+As an AI **Product Manager** with 3+ years of 0-to-1 execution across drone autonomy, healthcare SaaS, and enterprise security, I have consistently transformed ambiguous technical capabilities into revenue-generating products—precisely the mandate driving UKG’s HCM innovation. My background building LLM-native workflows, agentic systems, and developer-facing platforms at FlytBase aligns directly with your focus on embedding AI to automate complex workforce decisions. I am eager to bring this builder mindset to a **Product Manager** role where deep technical fluency meets scalable SaaS impact.
+
+At FlytBase, I owned the end-to-end roadmap and launch of **Prediq**, an AI drone SaaS product, scaling it to **~$6K MRR** from concept by defining pricing, GTM, and integration architecture for enterprise fleets. At CrelioHealth, I spearheaded **Smart Reports**, an AI module that increased lab revenue by **~$2,000 MRR per lab** and cut patient registration time by **58%** and sample turnaround by **18%** via custom prompt pipelines and RAG architectures. Earlier at Sprinto, I automated cross-app compliance workflows using Python, Zapier, and Make, reducing audit prep cycles by **40%**.
+
+============================================================
+CANDIDATE CONTACT SUMMARY:
+Name: Saurao Dalvi
+Email: sauraodalvi97@gmail.com
+Resume: /home/runner/work/AutoJobs/AutoJobs/Saurao_Dalvi_Resume.pdf

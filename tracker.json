@@ -16868,14 +16868,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.com/jobs/companies/time-to-hire/freelance-technical-product-owner-enterprise-ai-aws-cloud-remote-berlin-302799",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-12-06",
-    "last_action_date": "2026-12-06",
+    "last_action_date": "2026-12-31",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-12-06",
         "action": "Lead added for Freelance Technical Product Owner - Enterprise AI & AWS Cloud (m/w/d) | Remote at Time to hire (Berlin). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-31",
+        "action": "Generated tailored application kit & cover letter (Time_to_hire_Freelance_Technical_Product_Owner_-_Enterprise_AI_AWS_Cloud_m_w_d_Remote.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -16887,14 +16891,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.com/jobs/companies/geotab/senior-product-manager-indoor-location-rtls-aachen-berlin-munich-139916",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-12-06",
-    "last_action_date": "2026-12-06",
+    "last_action_date": "2026-12-31",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-12-06",
         "action": "Lead added for Senior Product Manager, Indoor Location (RTLS) at Geotab (Aachen; Berlin; Munich). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-31",
+        "action": "Generated tailored application kit & cover letter (Geotab_Senior_Product_Manager_Indoor_Location_RTLS.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -16925,14 +16933,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/wolt-english/product-manager-discovery-london-365877",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-12-06",
-    "last_action_date": "2026-12-06",
+    "last_action_date": "2026-12-31",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-12-06",
         "action": "Lead added for Product Manager, Discovery at Wolt - English (London, England, United Kingdom). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-31",
+        "action": "Generated tailored application kit & cover letter (Wolt_-_English_Product_Manager_Discovery.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -16963,14 +16975,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/perk/senior-data-product-manager-control-london-435079",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-12-06",
-    "last_action_date": "2026-12-06",
+    "last_action_date": "2026-12-31",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-12-06",
         "action": "Lead added for Senior Data Product Manager - Control at Perk (London). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-31",
+        "action": "Generated tailored application kit & cover letter (Perk_Senior_Data_Product_Manager_-_Control.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -16982,14 +16998,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.fr/jobs/companies/vibe/staff-product-manager-measurement-reporting-paris-482872",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-12-06",
-    "last_action_date": "2026-12-06",
+    "last_action_date": "2026-12-31",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-12-06",
         "action": "Lead added for Staff Product Manager - Measurement & Reporting at Vibe (Paris). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2026-12-31",
+        "action": "Generated tailored application kit & cover letter (Vibe_Staff_Product_Manager_-_Measurement_Reporting.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -19498,6 +19518,63 @@
       {
         "date": "2026-12-30",
         "action": "Lead added for Digital Product Manager at The New Republic (Remote). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_41bb6a95",
+    "company": "Patronus",
+    "role": "Head of Product Management (f/m/x) - German-speaking",
+    "location": "Berlin",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/patronus/head-of-product-management-german-speaking-berlin-189598",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-31",
+    "last_action_date": "2026-12-31",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-31",
+        "action": "Lead added for Head of Product Management (f/m/x) - German-speaking at Patronus (Berlin). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_72fbc39e",
+    "company": "idealo internet GmbH",
+    "role": "Senior Product Manager (m|w|d) Search & Recommendation",
+    "location": "Berlin, Berlin, Deutschland",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/idealo-internet-gmbh/senior-product-manager-mwd-search-recommendation-berlin-499041",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-31",
+    "last_action_date": "2026-12-31",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-31",
+        "action": "Lead added for Senior Product Manager (m|w|d) Search & Recommendation at idealo internet GmbH (Berlin, Berlin, Deutschland). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_c411fa8e",
+    "company": "Janestreet",
+    "role": "Technical Product Manager",
+    "location": "London",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/janestreet/technical-product-manager-london-148699",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2026-12-31",
+    "last_action_date": "2026-12-31",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2026-12-31",
+        "action": "Lead added for Technical Product Manager at Janestreet (London). Initial status: JOB_LINK_SAVED."
       }
     ]
   }

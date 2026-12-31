@@ -1,0 +1,36 @@
+============================================================
+COVER LETTER & APPLICATION KIT
+Target: Product Manager, Discovery at Wolt - English
+Apply Link: https://www.arbeitnow.co.uk/jobs/companies/wolt-english/product-manager-discovery-london-365877
+Date Generated: 2026-12-31
+============================================================
+
+[Your Name]
+[Your Phone Number] | [Your Email]
+[Your LinkedIn Profile] | [Your Portfolio URL]
+
+[Date]
+
+Hiring Manager, Product
+Wolt
+London, England, United Kingdom
+
+**RE: Product Manager, Discovery**
+
+Dear Hiring Manager,
+
+I am writing to express my strong interest in the Product Manager, Discovery position at Wolt. As an AI Product Manager and Engineer with over three years of experience building 0-to-1 products, I specialize in bridging the gap between complex technical infrastructure and seamless user experiences. Having scaled AI-native solutions across drone autonomy and healthcare SaaS, I am eager to apply my expertise in agentic systems and LLM-powered workflows to optimize Wolt’s discovery engine, ensuring users find exactly what they need with frictionless precision.
+
+My track record is defined by delivering measurable commercial impact through rigorous product ownership. At FlytBase, I owned the 0-to-1 roadmap and launch of Prediq, scaling the AI drone SaaS to ~$6K MRR. While at CrelioHealth, I drove the roadmap for Smart Reports, increasing revenue by ~$2,000 MRR per lab, and engineered AI prompt pipelines that slashed patient registration time by 58% and sample turnaround by 18%. From building developer CLIs to indexing 50K+ ATS jobs for my own AI products, I have consistently operated as a high-velocity Product Manager who can navigate the entire lifecycle—from technical discovery and prototyping to full-scale market launch.
+
+Wolt’s commitment to operational excellence and a superior user journey aligns perfectly with my obsession for efficiency and automation. I am confident that my blend of AI engineering depth and product leadership will allow me to significantly enhance Wolt’s discovery experience. I welcome the opportunity to discuss how my background in building scalable, AI-driven products can drive growth and retention for your London team.
+
+Best regards,
+
+Saurao Dalvi
+
+============================================================
+CANDIDATE CONTACT SUMMARY:
+Name: Saurao Dalvi
+Email: sauraodalvi97@gmail.com
+Resume: /home/runner/work/AutoJobs/AutoJobs/Saurao_Dalvi_Resume.pdf
