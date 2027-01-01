@@ -16914,14 +16914,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/sonymusicentertainment/senior-product-manager-data-platform-pdego-london-424649",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-12-06",
-    "last_action_date": "2026-12-06",
+    "last_action_date": "2027-01-01",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-12-06",
         "action": "Lead added for Senior Product Manager, Data Platform - PDEGO at sonymusicentertainment (London). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2027-01-01",
+        "action": "Generated tailored application kit & cover letter (sonymusicentertainment_Senior_Product_Manager_Data_Platform_-_PDEGO.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -16956,14 +16960,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/swap/senior-product-manager-london-173987",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-12-06",
-    "last_action_date": "2026-12-06",
+    "last_action_date": "2027-01-01",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-12-06",
         "action": "Lead added for Senior Product Manager at Swap (London). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2027-01-01",
+        "action": "Generated tailored application kit & cover letter (Swap_Senior_Product_Manager.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -17021,14 +17029,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.nl/jobs/companies/flexport/senior-product-manager-amsterdam-246528",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-12-06",
-    "last_action_date": "2026-12-06",
+    "last_action_date": "2027-01-01",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-12-06",
         "action": "Lead added for Senior Product Manager at Flexport (Amsterdam). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2027-01-01",
+        "action": "Generated tailored application kit & cover letter (Flexport_Senior_Product_Manager.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -17059,14 +17071,18 @@
     "contact_name": "Hiring Manager",
     "contact_email": "",
     "apply_url": "https://jobicy.com/jobs/167852-product-manager-18",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-12-07",
-    "last_action_date": "2026-12-07",
+    "last_action_date": "2027-01-01",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-12-07",
         "action": "Lead added for Product Manager at Trading 212 (Bulgaria,  Germany,  Ireland,  Poland,  Spain,  UK (Remote)). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2027-01-01",
+        "action": "Generated tailored application kit & cover letter (Trading_212_Product_Manager.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -17078,14 +17094,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.com/jobs/companies/unzer/senior-product-manager-pos-payments-berlin-465814",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-12-07",
-    "last_action_date": "2026-12-07",
+    "last_action_date": "2027-01-01",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-12-07",
         "action": "Lead added for Senior Product Manager - POS Payments (m/f/d) at Unzer (Berlin). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2027-01-01",
+        "action": "Generated tailored application kit & cover letter (Unzer_Senior_Product_Manager_-_POS_Payments_m_f_d.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -19575,6 +19595,82 @@
       {
         "date": "2026-12-31",
         "action": "Lead added for Technical Product Manager at Janestreet (London). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_129addbb",
+    "company": "0G",
+    "role": "Product Manager, Agent Platform",
+    "location": "Remote",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/0g/remote-product-manager-agent-platform-88618",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2027-01-01",
+    "last_action_date": "2027-01-01",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2027-01-01",
+        "action": "Lead added for Product Manager, Agent Platform at 0G (Remote). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_e472c1ba",
+    "company": "Midnite",
+    "role": "Lead Product Manager",
+    "location": "United Kingdom",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/midnite/lead-product-manager-united-kingdom-128501",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2027-01-01",
+    "last_action_date": "2027-01-01",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2027-01-01",
+        "action": "Lead added for Lead Product Manager at Midnite (United Kingdom). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_5d1374c9",
+    "company": "Doctolib",
+    "role": "Technical Product Manager - Production Data Storage (x/f/m)",
+    "location": "Paris",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.fr/jobs/companies/doctolib/technical-product-manager-production-data-storage-levallois-perret-485724",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2027-01-01",
+    "last_action_date": "2027-01-01",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2027-01-01",
+        "action": "Lead added for Technical Product Manager - Production Data Storage (x/f/m) at Doctolib (Paris). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_49b27b52",
+    "company": "DeepHealth",
+    "role": "Principal Product Manager, Acute Care CT",
+    "location": "Paris, Île-de-France, France",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.fr/jobs/companies/deephealth/principal-product-manager-acute-care-ct-paris-228836",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2027-01-01",
+    "last_action_date": "2027-01-01",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2027-01-01",
+        "action": "Lead added for Principal Product Manager, Acute Care CT at DeepHealth (Paris, Île-de-France, France). Initial status: JOB_LINK_SAVED."
       }
     ]
   }
