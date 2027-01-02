@@ -17052,14 +17052,18 @@
     "contact_name": "Hiring Manager",
     "contact_email": "",
     "apply_url": "https://jobicy.com/jobs/167858-lead-product-manager-5",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-12-07",
-    "last_action_date": "2026-12-07",
+    "last_action_date": "2027-01-02",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-12-07",
         "action": "Lead added for Lead Product Manager at Trading 212 (Bulgaria,  Germany,  Ireland,  Poland,  Spain,  UK (Remote)). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2027-01-02",
+        "action": "Generated tailored application kit & cover letter (Trading_212_Lead_Product_Manager.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -17117,14 +17121,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/zyngacareers/senior-product-manager-naturalmotion-london-284680",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-12-07",
-    "last_action_date": "2026-12-07",
+    "last_action_date": "2027-01-02",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-12-07",
         "action": "Lead added for Senior Product Manager - NaturalMotion at Zyngacareers (London). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2027-01-02",
+        "action": "Generated tailored application kit & cover letter (Zyngacareers_Senior_Product_Manager_-_NaturalMotion.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -17155,14 +17163,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/form3/product-manager-uk-emerging-payments-234075",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-12-07",
-    "last_action_date": "2026-12-07",
+    "last_action_date": "2027-01-02",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-12-07",
         "action": "Lead added for Product Manager - UK Emerging Payments at Form3 (). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2027-01-02",
+        "action": "Generated tailored application kit & cover letter (Form3_Product_Manager_-_UK_Emerging_Payments.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -17212,14 +17224,18 @@
     "contact_name": "Recruiting Team",
     "contact_email": "",
     "apply_url": "https://remoteOK.com/remote-jobs/remote-product-manager-euler-1138626",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-12-07",
-    "last_action_date": "2026-12-07",
+    "last_action_date": "2027-01-02",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-12-07",
         "action": "Lead added for Product Manager at EULER (Worldwide). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2027-01-02",
+        "action": "Generated tailored application kit & cover letter (EULER_Product_Manager.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -17307,14 +17323,18 @@
     "contact_name": "Talent Acquisition",
     "contact_email": "",
     "apply_url": "https://www.arbeitnow.com/jobs/companies/alpas/senior-product-manager-berlin-326086",
-    "status": "JOB_LINK_SAVED",
+    "status": "APPLICATION_READY",
     "date_applied": "2026-12-08",
-    "last_action_date": "2026-12-08",
+    "last_action_date": "2027-01-02",
     "followup_count": 0,
     "history": [
       {
         "date": "2026-12-08",
         "action": "Lead added for Senior Product Manager (f/m/d) at Alpas (Berlin). Initial status: JOB_LINK_SAVED."
+      },
+      {
+        "date": "2027-01-02",
+        "action": "Generated tailored application kit & cover letter (Alpas_Senior_Product_Manager_f_m_d.txt). Status updated to APPLICATION_READY."
       }
     ]
   },
@@ -19671,6 +19691,25 @@
       {
         "date": "2027-01-01",
         "action": "Lead added for Principal Product Manager, Acute Care CT at DeepHealth (Paris, Île-de-France, France). Initial status: JOB_LINK_SAVED."
+      }
+    ]
+  },
+  {
+    "job_id": "job_21011fb3",
+    "company": "N8N",
+    "role": "Senior Product Manager - Core Platform (Engine, Scale & Reliability)",
+    "location": "Germany",
+    "contact_name": "Talent Acquisition",
+    "contact_email": "",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/n8n/senior-product-manager-core-platform-engine-scale-reliability-germany-224144",
+    "status": "JOB_LINK_SAVED",
+    "date_applied": "2027-01-02",
+    "last_action_date": "2027-01-02",
+    "followup_count": 0,
+    "history": [
+      {
+        "date": "2027-01-02",
+        "action": "Lead added for Senior Product Manager - Core Platform (Engine, Scale & Reliability) at N8N (Germany). Initial status: JOB_LINK_SAVED."
       }
     ]
   }
